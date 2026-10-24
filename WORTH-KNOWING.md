@@ -8,6 +8,55 @@ Grouped by who it's most relevant to; an entry can appear more than once.
 
 ## Social
 
+### Hypit: the repo exists now (correcting 2026-09-30)
+_From the [2026-10-25](reviews/2026-10-25.md) review._
+**Source:** @haneefbuilds.ai, https://www.instagram.com/p/De0xibcTMkE/
+- **What it actually is:** a Claude Code / Codex skill plus CLI. It describes a
+  video as "SVML", a markup where captions, B-roll and effects are anchored to
+  words instead of timestamps, and renders it. The post leads with "clone any
+  viral reel and swap the host". The README makes the same pitch, but it also
+  says you can start from templates or a plain description instead.
+- **Verified:** `hypit-ai/hypit` has 25,370 stars, created 2026-07-29, last push
+  2026-10-24. Its licence is "Apache-2.0 with conditions", which GitHub can't
+  classify (NOASSERTION). The 2026-09-30 review called it unverifiable because
+  no matching repo turned up at the time. That was wrong, or the repo was renamed
+  since then. It is real. Not scanned, because it isn't a candidate.
+- **Takeaway:** don't install it yet. `hyperframes` is already in the manifest
+  and covers code-rendered video. Cloning another creator's working reel and
+  swapping in a new face or host carries copyright and likeness risk for client
+  work. The word-anchored timing idea is the interesting part. Look again if the
+  licence becomes standard and someone has a template-first use for it.
+- **Relevant to:** video, social.
+
+### "Free twin of your paid software" listicles (four posts)
+_From the [2026-10-25](reviews/2026-10-25.md) review._
+**Sources:** @lukegarvai, https://www.instagram.com/p/De29OvIID8C/;
+@think_macro_, https://www.instagram.com/p/DezCrecDDSm/;
+@sahni.ai, https://www.instagram.com/p/DesPQv5Ao2_/;
+@replace.so, https://www.tiktok.com/@replace.so/video/7698835284540116257
+- **What it actually is:** four self-hosted SaaS-replacement lists. The repos
+  are real, but most were already listed on 2026-10-16 and 2026-10-21. "Paste
+  any link into Claude and it will set it up for you" skips over the hosting,
+  backups and security patching you then own.
+- **Verified (GitHub API):** Documenso 15,546 (AGPL-3.0); Stirling-PDF 94,889;
+  Umami 39,643 (MIT); Ghost 55,598 (MIT); AppFlowy 77,718 (AGPL-3.0); listmonk
+  23,951 (AGPL-3.0); Formbricks 13,143; WeKnora (Tencent) 35,308; OpenWhispr
+  9,892 (MIT); OpenProject 16,623 (GPL-3.0); Chatwoot 38,184; Cap 23,688;
+  Coolify 63,731 (Apache-2.0); FluidVoice 12,442 (GPL-3.0); Omnara 3,233
+  (Apache-2.0); `marclou/mailcheap` 1,396; `oneglanse/oneglanse` 231;
+  `ansvisor/ansvisor` 161. `calcom/cal.com` now redirects to `calcom/cal.diy`
+  (49,305). Several licences are non-standard (NOASSERTION), so read them before
+  self-hosting for a client. The @sahni.ai list also includes Supabase (already
+  the stack), Maxun (judged 2026-08-19), OpenHands, Langflow, Dify, Open WebUI,
+  Browser Use and Crawl4AI. The built-in browser and `playwright-cli` already
+  cover browser automation.
+- **Takeaway:** nothing to install. Oneglanse and Ansvisor track how a brand
+  appears in ChatGPT, Perplexity and Google AI Overviews. That fits AEO
+  reporting, but both are under 250 stars, so watch them rather than adopt.
+  Umami is the light cookie-free analytics option if a client site wants to drop
+  the consent banner (Plausible was noted earlier for the same reason).
+- **Relevant to:** editorial, social, leadership.
+
 ### Claude Shorts: long-form to short-form clip skill
 _From the [2026-10-21](reviews/2026-10-21.md) review._
 **Source:** @brennanwells__, https://www.instagram.com/p/Deidr7QOet0/
@@ -111,6 +160,26 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Video
 
+### Hypit: the repo exists now (correcting 2026-09-30)
+_From the [2026-10-25](reviews/2026-10-25.md) review._
+**Source:** @haneefbuilds.ai, https://www.instagram.com/p/De0xibcTMkE/
+- **What it actually is:** a Claude Code / Codex skill plus CLI. It describes a
+  video as "SVML", a markup where captions, B-roll and effects are anchored to
+  words instead of timestamps, and renders it. The post leads with "clone any
+  viral reel and swap the host". The README makes the same pitch, but it also
+  says you can start from templates or a plain description instead.
+- **Verified:** `hypit-ai/hypit` has 25,370 stars, created 2026-07-29, last push
+  2026-10-24. Its licence is "Apache-2.0 with conditions", which GitHub can't
+  classify (NOASSERTION). The 2026-09-30 review called it unverifiable because
+  no matching repo turned up at the time. That was wrong, or the repo was renamed
+  since then. It is real. Not scanned, because it isn't a candidate.
+- **Takeaway:** don't install it yet. `hyperframes` is already in the manifest
+  and covers code-rendered video. Cloning another creator's working reel and
+  swapping in a new face or host carries copyright and likeness risk for client
+  work. The word-anchored timing idea is the interesting part. Look again if the
+  licence becomes standard and someone has a template-first use for it.
+- **Relevant to:** video, social.
+
 ### Claude Shorts: long-form to short-form clip skill
 _From the [2026-10-21](reviews/2026-10-21.md) review._
 **Source:** @brennanwells__, https://www.instagram.com/p/Deidr7QOet0/
@@ -199,6 +268,35 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** video.
 
 ## Editorial
+
+### "Free twin of your paid software" listicles (four posts)
+_From the [2026-10-25](reviews/2026-10-25.md) review._
+**Sources:** @lukegarvai, https://www.instagram.com/p/De29OvIID8C/;
+@think_macro_, https://www.instagram.com/p/DezCrecDDSm/;
+@sahni.ai, https://www.instagram.com/p/DesPQv5Ao2_/;
+@replace.so, https://www.tiktok.com/@replace.so/video/7698835284540116257
+- **What it actually is:** four self-hosted SaaS-replacement lists. The repos
+  are real, but most were already listed on 2026-10-16 and 2026-10-21. "Paste
+  any link into Claude and it will set it up for you" skips over the hosting,
+  backups and security patching you then own.
+- **Verified (GitHub API):** Documenso 15,546 (AGPL-3.0); Stirling-PDF 94,889;
+  Umami 39,643 (MIT); Ghost 55,598 (MIT); AppFlowy 77,718 (AGPL-3.0); listmonk
+  23,951 (AGPL-3.0); Formbricks 13,143; WeKnora (Tencent) 35,308; OpenWhispr
+  9,892 (MIT); OpenProject 16,623 (GPL-3.0); Chatwoot 38,184; Cap 23,688;
+  Coolify 63,731 (Apache-2.0); FluidVoice 12,442 (GPL-3.0); Omnara 3,233
+  (Apache-2.0); `marclou/mailcheap` 1,396; `oneglanse/oneglanse` 231;
+  `ansvisor/ansvisor` 161. `calcom/cal.com` now redirects to `calcom/cal.diy`
+  (49,305). Several licences are non-standard (NOASSERTION), so read them before
+  self-hosting for a client. The @sahni.ai list also includes Supabase (already
+  the stack), Maxun (judged 2026-08-19), OpenHands, Langflow, Dify, Open WebUI,
+  Browser Use and Crawl4AI. The built-in browser and `playwright-cli` already
+  cover browser automation.
+- **Takeaway:** nothing to install. Oneglanse and Ansvisor track how a brand
+  appears in ChatGPT, Perplexity and Google AI Overviews. That fits AEO
+  reporting, but both are under 250 stars, so watch them rather than adopt.
+  Umami is the light cookie-free analytics option if a client site wants to drop
+  the consent banner (Plausible was noted earlier for the same reason).
+- **Relevant to:** editorial, social, leadership.
 
 ### Local inference is genuinely viable on consumer hardware
 _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
@@ -341,6 +439,55 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### What a forensic tool pulls off a seized laptop
+_From the [2026-10-25](reviews/2026-10-25.md) review._
+**Source:** @khanjicyber, https://www.instagram.com/p/DeqVXtaMXXw/
+- **What it actually is:** a forensics lab demo of a commercial extraction
+  tool run against an unlocked or sleeping Mac and Windows laptop. It recovered
+  deleted files, Teams/Slack/iMessage/WhatsApp messages, browser history, saved
+  browser passwords and session cookies that log in from another device. Signal
+  held because its data is encrypted at rest behind a PIN.
+- **Verified:** partially. The defence it names is standard and correct: full
+  disk encryption (FileVault on macOS, BitLocker on Windows), and the machine
+  powered **off**, not asleep, because a sleeping machine keeps its keys in
+  memory. I did not verify the specific Citizen Lab and FBI/BitLocker-recovery-key
+  stories it cites, so don't repeat them as fact.
+- **Takeaway:** for anyone carrying client logins, keep FileVault on, shut the
+  machine down when travelling or crossing a border, and treat browser-saved
+  passwords and live session cookies as readable. Use a password manager instead.
+  This repo's own `cache/` holds live session cookies for the same reason, and
+  is why it is never committed.
+- **Relevant to:** leadership, leadership.
+
+### "Free twin of your paid software" listicles (four posts)
+_From the [2026-10-25](reviews/2026-10-25.md) review._
+**Sources:** @lukegarvai, https://www.instagram.com/p/De29OvIID8C/;
+@think_macro_, https://www.instagram.com/p/DezCrecDDSm/;
+@sahni.ai, https://www.instagram.com/p/DesPQv5Ao2_/;
+@replace.so, https://www.tiktok.com/@replace.so/video/7698835284540116257
+- **What it actually is:** four self-hosted SaaS-replacement lists. The repos
+  are real, but most were already listed on 2026-10-16 and 2026-10-21. "Paste
+  any link into Claude and it will set it up for you" skips over the hosting,
+  backups and security patching you then own.
+- **Verified (GitHub API):** Documenso 15,546 (AGPL-3.0); Stirling-PDF 94,889;
+  Umami 39,643 (MIT); Ghost 55,598 (MIT); AppFlowy 77,718 (AGPL-3.0); listmonk
+  23,951 (AGPL-3.0); Formbricks 13,143; WeKnora (Tencent) 35,308; OpenWhispr
+  9,892 (MIT); OpenProject 16,623 (GPL-3.0); Chatwoot 38,184; Cap 23,688;
+  Coolify 63,731 (Apache-2.0); FluidVoice 12,442 (GPL-3.0); Omnara 3,233
+  (Apache-2.0); `marclou/mailcheap` 1,396; `oneglanse/oneglanse` 231;
+  `ansvisor/ansvisor` 161. `calcom/cal.com` now redirects to `calcom/cal.diy`
+  (49,305). Several licences are non-standard (NOASSERTION), so read them before
+  self-hosting for a client. The @sahni.ai list also includes Supabase (already
+  the stack), Maxun (judged 2026-08-19), OpenHands, Langflow, Dify, Open WebUI,
+  Browser Use and Crawl4AI. The built-in browser and `playwright-cli` already
+  cover browser automation.
+- **Takeaway:** nothing to install. Oneglanse and Ansvisor track how a brand
+  appears in ChatGPT, Perplexity and Google AI Overviews. That fits AEO
+  reporting, but both are under 250 stars, so watch them rather than adopt.
+  Umami is the light cookie-free analytics option if a client site wants to drop
+  the consent banner (Plausible was noted earlier for the same reason).
+- **Relevant to:** editorial, social, leadership.
 
 ### xtool: build and install iOS apps without Xcode
 _From the [2026-10-22](reviews/2026-10-22.md) review._

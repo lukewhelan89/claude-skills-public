@@ -3,10 +3,25 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-203 posts.
+218 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-10-25](reviews/2026-10-25.md) | TikTok | [@replace.so](https://www.tiktok.com/@replace.so/video/7698835284540116257) | Worth knowing |  |
+| [2026-10-25](reviews/2026-10-25.md) | TikTok | [@martiendejong_dev](https://www.tiktok.com/@martiendejong_dev/video/7697007762215030048) | Already covered |  |
+| [2026-10-25](reviews/2026-10-25.md) | TikTok | [@codewithjerry01](https://www.tiktok.com/@codewithjerry01/video/7686762972202405142) | Rejected |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@think_macro_](https://www.instagram.com/p/DezCrecDDSm) | Worth knowing |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@mahanaicoach](https://www.instagram.com/p/Dewokr1scrn) | Rejected |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@sahni.ai](https://www.instagram.com/p/DesPQv5Ao2_) | Worth knowing |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@khanjicyber](https://www.instagram.com/p/DeqVXtaMXXw) | Worth knowing |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@nivedan.ai](https://www.instagram.com/p/DeRAnUjAkGO) | Rejected |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@eluna.ai](https://www.instagram.com/p/De3oEBkoDlS) | Rejected |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@awaltheaiman](https://www.instagram.com/p/De3LhlCgT9F) | Rejected |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@chase.h.ai](https://www.instagram.com/p/De2OY6tnH8x) | Already covered |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@lukegarvai](https://www.instagram.com/p/De29OvIID8C) | Worth knowing |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@angus.sewell](https://www.instagram.com/p/De1_9QYNadd) | Rejected |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@buildwithneej](https://www.instagram.com/p/De13HKjzXbR) | Already covered |  |
+| [2026-10-25](reviews/2026-10-25.md) | Instagram | [@haneefbuilds.ai](https://www.instagram.com/p/De0xibcTMkE) | Worth knowing |  |
 | [2026-10-22](reviews/2026-10-22.md) | Instagram | [@leo.synthes](https://www.instagram.com/p/DesTTFqNgkm) | Worth knowing |  |
 | [2026-10-21](reviews/2026-10-21.md) | TikTok | [@sitetusk](https://www.tiktok.com/@sitetusk/video/7696989826763050273) | Rejected |  |
 | [2026-10-21](reviews/2026-10-21.md) | TikTok | [@samdespo](https://www.tiktok.com/@samdespo/video/7698483535568473396) | Rejected |  |
