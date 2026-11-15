@@ -417,6 +417,18 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Sales
 
+### Eight layers around a model
+_From the [2026-11-15](reviews/2026-11-15.md) review._
+**Source:** @virex.explains, https://www.instagram.com/p/DfCi2s4zNno/
+- **What it actually is:** the argument that "our own AI" is prompt, RAG, tools,
+  access, guardrails, cache, router and observability — each added after
+  something broke.
+- **Verified:** no tool, nothing to check. It is a framing.
+- **Takeaway:** useful vocabulary for a client conversation about why "just use
+  an API" underestimates the work. Pairs with the agentic-marketing-department
+  framing logged 2026-10-13.
+- **Relevant to:** sales, leadership.
+
 ### The "$15k agentic marketing department" architecture
 _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 @structurewebworks, https://www.tiktok.com/@structurewebworks/video/7673353459688574226/
@@ -439,6 +451,76 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### Ponytail — where your own `// ponytail:` convention came from
+_From the [2026-11-15](reviews/2026-11-15.md) review._
+**Source:** @kumail.si, https://www.instagram.com/p/DfPnd1OKcBB/
+- **What it actually is:** a skill that "makes your AI agent think like the
+  laziest senior dev in the room. The best code is the code you never write."
+- **Verified:** `DietrichGebert/ponytail` — **190,913 stars**, MIT, created
+  2026-06-12, pushed 2026-10-29. One of the largest agent-skill repos on GitHub.
+- **Takeaway:** your global rules already carry a `// ponytail: <ceiling>,
+  <upgrade path>` marker convention for deliberate shortcuts, so the idea is
+  adopted. The upstream skill is the enforcement layer you don't have. Not
+  recommending an install — the convention is doing the work, and 190k stars is
+  not a reason on its own.
+- **Relevant to:** leadership.
+
+### Claude 2.0 desktop features
+_From the [2026-11-15](reviews/2026-11-15.md) review._
+**Source:** @arshman, https://www.instagram.com/p/DfT3OJEOBee/
+- **What it actually is:** a walkthrough of six desktop-app features, led by
+  "mods" — described as a moderator layer between you and the model.
+- **Verified:** not independently. This is vendor product surface, not a repo,
+  and I could not check the six features against primary docs from the post
+  alone. Treat the feature list as unconfirmed.
+- **Takeaway:** worth 90 seconds of your own time in the app rather than taking
+  a reel's word for it. If "mods" is what it sounds like, it overlaps the hook
+  and permission layers you just audited.
+- **Relevant to:** leadership.
+
+### Uncensored / "abliterated" models
+_From the [2026-11-15](reviews/2026-11-15.md) review._
+**Sources:** @bybetterhuman, https://www.instagram.com/p/DfkvAQFMGI4/;
+@tism.maxxing, https://www.instagram.com/p/DfghxaLt3Ey/
+- **What it actually is:** "abliterated" open models — an open model with the
+  refusal behaviour surgically removed. Named: Qwen3-27B, Gemma 4 12B, Mistral
+  Small variants.
+- **Verified:** the technique is real and the model families exist. Specific
+  sizes in the transcript are garbled by Whisper and I did not check them.
+- **Takeaway:** worth knowing this category exists and what the word means,
+  because it will come up. Not worth running: guardrail-stripped models produce
+  output you cannot put near client work, and this is the same class previously
+  rejected twice on reputational grounds.
+- **Relevant to:** leadership.
+
+### "Free open-source twin" listicles — four more
+_From the [2026-11-15](reviews/2026-11-15.md) review._
+**Sources:** @getintoai, https://www.instagram.com/p/DfPV34JmOfE/;
+@sahni.ai, https://www.instagram.com/p/De8-9mcCrHf/;
+@hugomxnning, https://www.instagram.com/p/De09BIUFJYP/;
+@technologybrief, https://www.instagram.com/p/De-P40vmS2H/
+- **What they actually are:** the same genre logged on 2026-10-25 — paid SaaS
+  replaced by self-hosted repos. @technologybrief's is a $35 Raspberry Pi
+  WireGuard VPN.
+- **Verified:** not re-checked. The October batch all verified real, so assume
+  the repos exist and the saving is real only if someone owns the ops.
+- **Takeaway:** this genre now recurs weekly and has produced nothing
+  actionable in two months. If it keeps coming, it is a candidate for a
+  standing "already judged this genre" rule rather than per-post analysis.
+- **Relevant to:** leadership.
+
+### Eight layers around a model
+_From the [2026-11-15](reviews/2026-11-15.md) review._
+**Source:** @virex.explains, https://www.instagram.com/p/DfCi2s4zNno/
+- **What it actually is:** the argument that "our own AI" is prompt, RAG, tools,
+  access, guardrails, cache, router and observability — each added after
+  something broke.
+- **Verified:** no tool, nothing to check. It is a framing.
+- **Takeaway:** useful vocabulary for a client conversation about why "just use
+  an API" underestimates the work. Pairs with the agentic-marketing-department
+  framing logged 2026-10-13.
+- **Relevant to:** sales, leadership.
 
 ### What a forensic tool pulls off a seized laptop
 _From the [2026-10-25](reviews/2026-10-25.md) review._
@@ -904,4 +986,12 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
   people", which is the useful part. Worth knowing the open CRM option exists;
   the ops cost is the reason it usually loses.
 - **Relevant to:** sales, leadership.
+
+## Everyone
+
+### Lightpanda's sibling: an official agent skill
+_From the [2026-11-15](reviews/2026-11-15.md) review._
+Covered under Recommended above — noted here because `lightpanda-io/agent-skill`
+is a separate, much smaller repo (118 stars) from the browser itself, and the
+post never mentions it.
 
