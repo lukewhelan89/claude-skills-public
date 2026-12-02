@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2026-10-25. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2026-12-02. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
@@ -48,6 +48,15 @@ Posts whose tool or claim was turned down, with the reason. Full context is in t
 
 | Reviewed | Post | Why rejected |
 |---|---|---|
+| [2026-12-02](reviews/2026-12-02.md) | @chase.h.ai, https://www.instagram.com/p/Df8_a1JjWTA/ | **Scan gate.** `JuneYaooo/rea-video` is real and bigger than claimed: **15,403** stars, Apache-2.0, created 2026-10-29, pushed 2026-11-30. SkillSpector static scan: **66/100 HIGH, DO_NOT_INSTALL**. Every HIGH finding is either a "credential access" pattern on a `.env` mention (in `.gitignore` and a doc's `--env-file` example) or a "hidden instruction" flag on `<!--mix-->` markers in its case-study docs. Those look like false positives, but the rule is that HIGH means rejected, not listed with a caveat. It also overlaps `video-shotcraft`, which is already in the manifest. See the open question. |
+| [2026-12-02](reviews/2026-12-02.md) | @sebastianhardy_, https://www.instagram.com/p/DgasnJJjBlY/ | Read from the frames: `sherlock-project/sherlock` (120,075), username OSINT across 400+ sites. `yetone/magpie` (44,392) pools every paid AI plan so that "when one account runs dry, the next picks up", which is subscription-limit evasion and likely breaks the providers' terms. `elementalsouls/Claude-BugHunter` (31,797), 85 offensive-security skills. CLI-Anything (69,450, covered 2026-10-16). `jingyaogong/minimind` (74,309), train a 64M model from scratch. n8n's assistant was unnamed. **Reputational:** the headline items are profiling people and gaming vendor terms. The harmless ones are covered or don't fit the stack. |
+| [2026-12-02](reviews/2026-12-02.md) | @itselwaleed, https://www.instagram.com/p/DgLpbR_IKLS/ | **Legal.** This is personal-contact enrichment, so the same Spam Act and Privacy Act problem that got Treg rejected on 2026-10-05. The post itself calls it creepy. |
+| [2026-12-02](reviews/2026-12-02.md) | @codrkai, https://www.instagram.com/p/DgEYbX9xsxK/ | **Reputational.** It's sold on stripped guardrails. Same category as 2026-10-06 and 2026-11-15. |
+| [2026-12-02](reviews/2026-12-02.md) | @chatgptricks, https://www.instagram.com/p/Df-VltrHRKC/ | **Paid ad** (`#HiggsfieldPartner`). I found no "GPU Harness" product. The Higgsfield MCP and CLI for Claude are real and were covered in earlier reports. A sponsored post making unverifiable discount claims is not evidence. |
+| [2026-12-02](reviews/2026-12-02.md) | @angus.sewell, https://www.instagram.com/p/DgaSRQdxhQQ/ | No tool, and the prompt sits behind a comment gate. The workflow clips other people's streams and posts them automatically, which carries copyright and platform risk. The one sound idea, relative outlier scoring, is covered above. |
+| [2026-12-02](reviews/2026-12-02.md) | @ethanvance.ai, https://www.instagram.com/p/Df-WNmAt1mj/ | An unsourced 60-second roundup. The Fable 5.2 item is true and already in use. The rest come with no names or links to check. |
+| [2026-12-02](reviews/2026-12-02.md) | @remonbiz, https://www.instagram.com/p/Df6RklpOXqN/ | Generic consumer advice ending in a VPN affiliate gate. Nothing for the setup. |
+| [2026-12-02](reviews/2026-12-02.md) | @bymarinamay, https://www.instagram.com/p/DgGBz0dDRXw/ | Off-topic and saved by accident. I judged it from the caption, which lists every title. |
 | [2026-11-15](reviews/2026-11-15.md) | @asharasjad, https://www.instagram.com/p/DfPX0wiu88a/ | **Unverifiable as described.** No repo named "agent desktop" exists in the `vercel` org; the five agent-related Vercel repos are eve, turborepo, ai, workflow and vercel-plugin, none matching. Either the name is wrong or the repo is not Vercel's. The link is gated behind a comment. |
 | [2026-11-15](reviews/2026-11-15.md) | @bestapps.ai, https://www.instagram.com/p/Dewk96ajAMO/ | Gated behind "comment DEEP"; no repo slug anywhere in caption or frames. The single-day record claim is extraordinary and unverifiable from the post. |
 | [2026-11-15](reviews/2026-11-15.md) | @sebastianhardy_, https://www.instagram.com/p/DfKph_rDpaQ/ | No repo or model name in caption or frames. Same creator, same gated-funnel pattern rejected on 2026-09-30 and 2026-10-11. |

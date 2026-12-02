@@ -3,10 +3,26 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-238 posts.
+254 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@sebastianhardy_](https://www.instagram.com/p/DgasnJJjBlY) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@angus.sewell](https://www.instagram.com/p/DgaSRQdxhQQ) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@paulaimarketing](https://www.instagram.com/p/DgQ7sh0BZVN) | Worth knowing |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@itselwaleed](https://www.instagram.com/p/DgLpbR_IKLS) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@getintoai](https://www.instagram.com/p/DgLSyhCE52l) | Worth knowing |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@eluna.ai](https://www.instagram.com/p/DgIQV8xksNE) | Worth knowing |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@brochbuilds](https://www.instagram.com/p/DgIOjdDjowP) | Already covered |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@bymarinamay](https://www.instagram.com/p/DgGBz0dDRXw) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@aiagently](https://www.instagram.com/p/DgFuOf9oEWI) | Worth knowing |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@codrkai](https://www.instagram.com/p/DgEYbX9xsxK) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@deployaibots](https://www.instagram.com/p/DfCz8bJBlwm) | Already covered |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@chase.h.ai](https://www.instagram.com/p/Df8_a1JjWTA) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@remonbiz](https://www.instagram.com/p/Df6RklpOXqN) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@ethanvance.ai](https://www.instagram.com/p/Df-WNmAt1mj) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@chatgptricks](https://www.instagram.com/p/Df-VltrHRKC) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@codrkai](https://www.instagram.com/p/Deu3gIvPcZg) | Worth knowing |  |
 | [2026-11-15](reviews/2026-11-15.md) | Instagram | [@angus.sewell](https://www.instagram.com/p/Dfr-53Pt5Bm) | Rejected |  |
 | [2026-11-15](reviews/2026-11-15.md) | Instagram | [@bybetterhuman](https://www.instagram.com/p/DfkvAQFMGI4) | Worth knowing |  |
 | [2026-11-15](reviews/2026-11-15.md) | Instagram | [@tism.maxxing](https://www.instagram.com/p/DfghxaLt3Ey) | Worth knowing |  |

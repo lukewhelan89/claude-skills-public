@@ -8,6 +8,56 @@ Grouped by who it's most relevant to; an entry can appear more than once.
 
 ## Social
 
+### Claude video-editing repo roundups: the useful parts
+_From the [2026-12-02](reviews/2026-12-02.md) review._
+**Sources:** @getintoai, https://www.instagram.com/p/DgLSyhCE52l/;
+@aiagently, https://www.instagram.com/p/DgFuOf9oEWI/
+- **What it actually is:** two carousels listing 10 and 15 repos for "turning
+  Claude into a video editor". The repo names appear only on screen. About half
+  the list is plumbing the harvester and `video-use` already rely on (yt-dlp,
+  Whisper, ffmpeg). The rest are agent skills.
+- **Verified (GitHub API):**
+  - `heygen-com/hyperframes`: **94,151**, Apache-2.0. Already in the manifest.
+  - `kajisho5/ffmpeg-skill`: **13,395**, MIT, created 2026-09-03, pushed
+    yesterday. 42 FFmpeg tools plus an MCP server.
+  - `zhuyansen/awesome-claude-video-skills`: **3,197**, no clear licence. A
+    curated list that says it tested 16 tools end to end.
+  - `iart-ai/motion-skills`: **2,507**, MIT. 56 motion-graphics skills.
+  - `Barty-Bart/motion-graphics`: **1,637**, licence unclear.
+  - `kurbaitaev/ghost-editor`: **1,014**, MIT, created 2026-09-24. Turns a
+    talking-head take into a reel, with 19 styles.
+  - `AgriciDaniel/claude-shorts`: **660**, MIT, last push 2026-07-11 (stale).
+    Covered 2026-10-21.
+  - `CloudAI-X/threejs-skills`: **4,646**, MIT.
+  - `LPengYang/MotionClone`: **652**. An ICLR 2025 research repo, not an agent
+    skill. `Bujiazi/MotionClone` redirects to it.
+  - `mattypark/Motion-graphics-skill`: 187, no licence.
+  - `ychol-kr/claude-ffmpeg-skill` and `impertio-studio/threejs-claude-skill-package`:
+    **404**. The second carousel lists repos that do not exist.
+- **Takeaway:** `video-use` (installed) and `hyperframes` (manifest) already
+  cover editing and HTML-to-video. If the video team wants one more skill to
+  try, `ghost-editor` is the most targeted one, built for talking-head reels.
+  The awesome list is the better place to browse than either carousel. Nothing
+  here earns a manifest slot without a reason `video-use` can't meet.
+- **Relevant to:** video, social.
+
+### Outlier scoring: rank a reel against its own account's baseline
+_From the [2026-12-02](reviews/2026-12-02.md) review._
+**Source:** @paulaimarketing, https://www.instagram.com/p/DgQ7sh0BZVN/
+- **What it actually is:** a "Content Format Radar" skill, gated behind a
+  comment. It reads a niche's top accounts through a tool called "Pozy", scores
+  each reel against that account's usual views (2× = winner, 5× = breakout), and
+  maps unused formats. The post also gives the same tip it carries on screen:
+  copy the small account's breakout, not the famous one's.
+- **Verified:** **No** for the tool. Neither the skill nor "Pozy" turned up on
+  GitHub or the web. Instagram trial reels are real, and several posting MCPs
+  (Postiz, Zernio, ReelDrop) expose them. The scoring method is just arithmetic
+  and is sound.
+- **Takeaway:** the idea is worth stealing, the tool is not: score views
+  relative to the account's own median, not in absolute terms. Any social
+  analytics export can do it. Don't chase the gated skill.
+- **Relevant to:** social, editorial.
+
 ### Hypit: the repo exists now (correcting 2026-09-30)
 _From the [2026-10-25](reviews/2026-10-25.md) review._
 **Source:** @haneefbuilds.ai, https://www.instagram.com/p/De0xibcTMkE/
@@ -160,6 +210,39 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Video
 
+### Claude video-editing repo roundups: the useful parts
+_From the [2026-12-02](reviews/2026-12-02.md) review._
+**Sources:** @getintoai, https://www.instagram.com/p/DgLSyhCE52l/;
+@aiagently, https://www.instagram.com/p/DgFuOf9oEWI/
+- **What it actually is:** two carousels listing 10 and 15 repos for "turning
+  Claude into a video editor". The repo names appear only on screen. About half
+  the list is plumbing the harvester and `video-use` already rely on (yt-dlp,
+  Whisper, ffmpeg). The rest are agent skills.
+- **Verified (GitHub API):**
+  - `heygen-com/hyperframes`: **94,151**, Apache-2.0. Already in the manifest.
+  - `kajisho5/ffmpeg-skill`: **13,395**, MIT, created 2026-09-03, pushed
+    yesterday. 42 FFmpeg tools plus an MCP server.
+  - `zhuyansen/awesome-claude-video-skills`: **3,197**, no clear licence. A
+    curated list that says it tested 16 tools end to end.
+  - `iart-ai/motion-skills`: **2,507**, MIT. 56 motion-graphics skills.
+  - `Barty-Bart/motion-graphics`: **1,637**, licence unclear.
+  - `kurbaitaev/ghost-editor`: **1,014**, MIT, created 2026-09-24. Turns a
+    talking-head take into a reel, with 19 styles.
+  - `AgriciDaniel/claude-shorts`: **660**, MIT, last push 2026-07-11 (stale).
+    Covered 2026-10-21.
+  - `CloudAI-X/threejs-skills`: **4,646**, MIT.
+  - `LPengYang/MotionClone`: **652**. An ICLR 2025 research repo, not an agent
+    skill. `Bujiazi/MotionClone` redirects to it.
+  - `mattypark/Motion-graphics-skill`: 187, no licence.
+  - `ychol-kr/claude-ffmpeg-skill` and `impertio-studio/threejs-claude-skill-package`:
+    **404**. The second carousel lists repos that do not exist.
+- **Takeaway:** `video-use` (installed) and `hyperframes` (manifest) already
+  cover editing and HTML-to-video. If the video team wants one more skill to
+  try, `ghost-editor` is the most targeted one, built for talking-head reels.
+  The awesome list is the better place to browse than either carousel. Nothing
+  here earns a manifest slot without a reason `video-use` can't meet.
+- **Relevant to:** video, social.
+
 ### Hypit: the repo exists now (correcting 2026-09-30)
 _From the [2026-10-25](reviews/2026-10-25.md) review._
 **Source:** @haneefbuilds.ai, https://www.instagram.com/p/De0xibcTMkE/
@@ -268,6 +351,23 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** video.
 
 ## Editorial
+
+### Outlier scoring: rank a reel against its own account's baseline
+_From the [2026-12-02](reviews/2026-12-02.md) review._
+**Source:** @paulaimarketing, https://www.instagram.com/p/DgQ7sh0BZVN/
+- **What it actually is:** a "Content Format Radar" skill, gated behind a
+  comment. It reads a niche's top accounts through a tool called "Pozy", scores
+  each reel against that account's usual views (2× = winner, 5× = breakout), and
+  maps unused formats. The post also gives the same tip it carries on screen:
+  copy the small account's breakout, not the famous one's.
+- **Verified:** **No** for the tool. Neither the skill nor "Pozy" turned up on
+  GitHub or the web. Instagram trial reels are real, and several posting MCPs
+  (Postiz, Zernio, ReelDrop) expose them. The scoring method is just arithmetic
+  and is sound.
+- **Takeaway:** the idea is worth stealing, the tool is not: score views
+  relative to the account's own median, not in absolute terms. Any social
+  analytics export can do it. Don't chase the gated skill.
+- **Relevant to:** social, editorial.
 
 ### "Free twin of your paid software" listicles (four posts)
 _From the [2026-10-25](reviews/2026-10-25.md) review._
@@ -451,6 +551,34 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### GGUF vs MLX vs NVFP4: which local model format
+_From the [2026-12-02](reviews/2026-12-02.md) review._
+**Source:** @codrkai, https://www.instagram.com/p/Deu3gIvPcZg/
+- **What it actually is:** a clear explainer. GGUF runs anywhere (llama.cpp,
+  LM Studio, Ollama). MLX is the faster option on Apple Silicon. NVFP4 suits
+  NVIDIA 50-series cards. Download with `hf download`, and 4-bit quants are the
+  usual trade-off.
+- **Verified:** partially. The format and hardware pairings match the
+  llama.cpp, MLX and Hugging Face CLI docs. I did not check the "oMLX" server
+  app it recommends.
+- **Takeaway:** a reference for if local models ever matter. Nothing in the
+  current setup runs one.
+- **Relevant to:** leadership.
+
+### Boris Cherny's Claude Code talk
+_From the [2026-12-02](reviews/2026-12-02.md) review._
+**Source:** @eluna.ai, https://www.instagram.com/p/DgIQV8xksNE/
+- **What it actually is:** a promo for a talk by the Claude Code lead on
+  prompts, CLAUDE.md, memory, parallel sessions, and plan-then-verify. The
+  frames show a conference stage. The link sits behind a comment gate.
+- **Verified:** partially. Secondhand write-ups of a "30 minutes to master
+  Claude Code" talk exist. I couldn't find the video itself or confirm the
+  runtime.
+- **Takeaway:** every theme it lists is already in the global rules: CLAUDE.md
+  and memory, plan mode, verification. Watch it if it surfaces, but nothing
+  here needs changing.
+- **Relevant to:** leadership.
 
 ### Ponytail — where your own `// ponytail:` convention came from
 _From the [2026-11-15](reviews/2026-11-15.md) review._
