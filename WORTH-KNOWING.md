@@ -352,6 +352,34 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Editorial
 
+### Broken-link building through a Claude SEO connector
+_From the [2026-12-06](reviews/2026-12-06.md) review._
+**Source:** @paulaimarketing, https://www.instagram.com/p/DgbOqyOs_Z5/
+- **What it actually is:** broken-link building, a long-standing SEO tactic,
+  packaged as "Claude can hack your competitor's backlinks". You find the
+  roundup pages that link to a competitor, look for dead links, rebuild the
+  dead page's content from the Internet Archive, and pitch the author. The
+  third "hunt" also works: a company on a list has shut down but its domain
+  still resolves, so link checkers report it as fine. The "SEO connector" sits
+  behind a comment gate. The frames show the claude.ai connector directory
+  filtered by "SEO", listing **Ahrefs** (Connector) and **Distribb** (Skill and
+  Connector). The video never says which one it uses.
+- **Verified:** partially. The connector screen is real UI. The Pew link-rot
+  figure ("1 in 4 news pages") is shown as a 2024 study, and that matches Pew's
+  published link-rot research. I did not test either connector, and the
+  on-screen numbers are marked "Values illustrative".
+- **Takeaway:** a reasonable workflow for client SEO or for the agency's own
+  site. The installed `seo-audit` and `ai-seo` skills cover auditing, not
+  backlink prospecting, so the connector would be the missing data source.
+  Ahrefs needs a paid Ahrefs account. The post's "never ask for the link" line
+  is outreach etiquette, not a trick. The email still has to come from a real
+  person with the replacement content ready. Bulk automated outreach would
+  fall under the Spam Act.
+- **Relevant to:** editorial, sales.
+- **Side note:** the `openseo` plugin, recorded as installed on 2026-10-13, no
+  longer appears in the plugin registry or cache. It may have been removed on
+  purpose.
+
 ### Outlier scoring: rank a reel against its own account's baseline
 _From the [2026-12-02](reviews/2026-12-02.md) review._
 **Source:** @paulaimarketing, https://www.instagram.com/p/DgQ7sh0BZVN/
@@ -517,6 +545,34 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Sales
 
+### Broken-link building through a Claude SEO connector
+_From the [2026-12-06](reviews/2026-12-06.md) review._
+**Source:** @paulaimarketing, https://www.instagram.com/p/DgbOqyOs_Z5/
+- **What it actually is:** broken-link building, a long-standing SEO tactic,
+  packaged as "Claude can hack your competitor's backlinks". You find the
+  roundup pages that link to a competitor, look for dead links, rebuild the
+  dead page's content from the Internet Archive, and pitch the author. The
+  third "hunt" also works: a company on a list has shut down but its domain
+  still resolves, so link checkers report it as fine. The "SEO connector" sits
+  behind a comment gate. The frames show the claude.ai connector directory
+  filtered by "SEO", listing **Ahrefs** (Connector) and **Distribb** (Skill and
+  Connector). The video never says which one it uses.
+- **Verified:** partially. The connector screen is real UI. The Pew link-rot
+  figure ("1 in 4 news pages") is shown as a 2024 study, and that matches Pew's
+  published link-rot research. I did not test either connector, and the
+  on-screen numbers are marked "Values illustrative".
+- **Takeaway:** a reasonable workflow for client SEO or for the agency's own
+  site. The installed `seo-audit` and `ai-seo` skills cover auditing, not
+  backlink prospecting, so the connector would be the missing data source.
+  Ahrefs needs a paid Ahrefs account. The post's "never ask for the link" line
+  is outreach etiquette, not a trick. The email still has to come from a real
+  person with the replacement content ready. Bulk automated outreach would
+  fall under the Spam Act.
+- **Relevant to:** editorial, sales.
+- **Side note:** the `openseo` plugin, recorded as installed on 2026-10-13, no
+  longer appears in the plugin registry or cache. It may have been removed on
+  purpose.
+
 ### Eight layers around a model
 _From the [2026-11-15](reviews/2026-11-15.md) review._
 **Source:** @virex.explains, https://www.instagram.com/p/DfCi2s4zNno/
@@ -551,6 +607,58 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### ARTEX: the AI pentest framework, and why to scan repo history for secrets
+_From the [2026-12-06](reviews/2026-12-06.md) review._
+**Source:** @remonbiz, https://www.instagram.com/p/DgY7In7uec3/
+- **What it actually is:** ARTEX is a self-hosted, multi-agent penetration
+  testing system. A planner agent splits a target into steps and worker agents
+  run real tools. It has a Go backend, a Next.js UI, Docker and Postgres, and it
+  is model-agnostic. The post spells it "Bartex" and "R-text" in the audio, but
+  the frames show "ARTEX". It says the author took the repo down in October
+  and forks remain, and that much checks out.
+- **Verified (GitHub API):**
+  - `Autumn-27/ARTEX`, the original: **404**. It is gone.
+  - `BaaRai/ARTEX`: **32,812** stars, created 2026-10-08, pushed 2026-12-05.
+    It describes itself as a "community continuation" under AGPL-3.0.
+  - `ThreatDefence/agentic-attack-detections`: **1,185** stars, created
+    2026-11-20. Detection rules and IOCs for ARTEX and about ten similar
+    frameworks (KQL, Sigma, Suricata, YARA and others).
+  - **Not verified:** the attribution to specific bank breaches, a supply-chain
+    compromise and named threat groups. Those appear only as headline
+    screenshots in the video. I have not confirmed them and they should not be
+    repeated as fact.
+  - `gitleaks/gitleaks`, the scanner the post means by "Git links": **31,575**
+    stars, MIT, pushed 2026-11-25. It is **not installed** on this machine.
+- **Takeaway:** the existing `secret-guard` hook blocks *new* commits that hold
+  a key shape. It does not look at history. A one-off
+  `gitleaks git <repo>` across the repos you own would catch anything committed
+  before the hook existed. This fits the open "revoke PAT" item from the
+  October security review. Do not run ARTEX or any of its forks. It is offensive
+  tooling, and the fork network is the very thing the post warns about.
+- **Relevant to:** leadership, leadership.
+
+### icm-architect: "folder structure as agent architecture"
+_From the [2026-12-06](reviews/2026-12-06.md) review._
+**Source:** @lostandlucky, https://www.instagram.com/p/DgjOSQ3oj-4/
+- **What it actually is:** the post says agents are "a waste of time" and that
+  Anthropic now agrees. The talk it cites, visible in the frames as "DON'T
+  BUIL…", by Barry Zhang, with an "Agent Skills" slide, argues that agents
+  should be given **skills**, meaning folders of procedural knowledge. It does
+  not say to stop using agents, so the post overstates it. The repo it plugs
+  is visible in every GitHub frame. It is an agent skill that designs a
+  process or idea as an "ICM workspace" (a folder layout the agent works
+  through), or restructures an existing folder into one.
+- **Verified (GitHub API):** `RinDig/icm-architect`: **5,683** stars, MIT,
+  created 2026-07-18, last push 2026-10-24. Not scanned with SkillSpector,
+  because it is not going in the manifest.
+- **Takeaway:** the idea underneath, skills and folders over bespoke agents,
+  is already how this setup works (vendored skills, `CLAUDE.md` per repo,
+  memory files). The repo adds a structured methodology for laying out a new
+  workspace. It might be worth a look before scaffolding the next multi-step
+  internal tool, but it changes nothing today. The post is mostly a grievance
+  video with a follow ask.
+- **Relevant to:** leadership.
 
 ### GGUF vs MLX vs NVFP4: which local model format
 _From the [2026-12-02](reviews/2026-12-02.md) review._
