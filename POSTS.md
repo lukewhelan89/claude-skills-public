@@ -3,10 +3,13 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-257 posts.
+260 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-07](reviews/2026-12-07.md) | TikTok | [@samdespo](https://www.tiktok.com/@samdespo/video/7714058373255253268) | Already covered |  |
+| [2026-12-07](reviews/2026-12-07.md) | Instagram | [@chatgptricks](https://www.instagram.com/p/Dgm2TRrm3C-) | Worth knowing |  |
+| [2026-12-07](reviews/2026-12-07.md) | Instagram | [@agentic.james](https://www.instagram.com/p/Dgk47FyMTyO) | Rejected |  |
 | [2026-12-06](reviews/2026-12-06.md) | Instagram | [@lostandlucky](https://www.instagram.com/p/DgjOSQ3oj-4) | Worth knowing |  |
 | [2026-12-06](reviews/2026-12-06.md) | Instagram | [@paulaimarketing](https://www.instagram.com/p/DgbOqyOs_Z5) | Worth knowing |  |
 | [2026-12-06](reviews/2026-12-06.md) | Instagram | [@remonbiz](https://www.instagram.com/p/DgY7In7uec3) | Worth knowing |  |

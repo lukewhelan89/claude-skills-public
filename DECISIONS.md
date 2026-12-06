@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2026-12-06. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2026-12-07. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
@@ -48,6 +48,7 @@ Posts whose tool or claim was turned down, with the reason. Full context is in t
 
 | Reviewed | Post | Why rejected |
 |---|---|---|
+| [2026-12-07](reviews/2026-12-07.md) | @agentic.james, https://www.instagram.com/p/Dgk47FyMTyO/ | **Terms-of-service risk.** The repo is real: `router-for-me/CLIProxyAPI`, 60,179 stars, MIT, pushed 2026-12-06. It is on screen even though the post gates the link behind "comment proxy". But pooling consumer subscriptions to dodge usage limits, and re-serving them as an API to sandboxes and other machines, is exactly what consumer plan terms forbid. The author says so twice ("definitely not something these companies want you to do"). Running it on business accounts risks a ban on the accounts the work depends on. It would also route session tokens through a third-party proxy. |
 | [2026-12-02](reviews/2026-12-02.md) | @chase.h.ai, https://www.instagram.com/p/Df8_a1JjWTA/ | **Scan gate.** `JuneYaooo/rea-video` is real and bigger than claimed: **15,403** stars, Apache-2.0, created 2026-10-29, pushed 2026-11-30. SkillSpector static scan: **66/100 HIGH, DO_NOT_INSTALL**. Every HIGH finding is either a "credential access" pattern on a `.env` mention (in `.gitignore` and a doc's `--env-file` example) or a "hidden instruction" flag on `<!--mix-->` markers in its case-study docs. Those look like false positives, but the rule is that HIGH means rejected, not listed with a caveat. It also overlaps `video-shotcraft`, which is already in the manifest. See the open question. |
 | [2026-12-02](reviews/2026-12-02.md) | @sebastianhardy_, https://www.instagram.com/p/DgasnJJjBlY/ | Read from the frames: `sherlock-project/sherlock` (120,075), username OSINT across 400+ sites. `yetone/magpie` (44,392) pools every paid AI plan so that "when one account runs dry, the next picks up", which is subscription-limit evasion and likely breaks the providers' terms. `elementalsouls/Claude-BugHunter` (31,797), 85 offensive-security skills. CLI-Anything (69,450, covered 2026-10-16). `jingyaogong/minimind` (74,309), train a 64M model from scratch. n8n's assistant was unnamed. **Reputational:** the headline items are profiling people and gaming vendor terms. The harmless ones are covered or don't fit the stack. |
 | [2026-12-02](reviews/2026-12-02.md) | @itselwaleed, https://www.instagram.com/p/DgLpbR_IKLS/ | **Legal.** This is personal-contact enrichment, so the same Spam Act and Privacy Act problem that got Treg rejected on 2026-10-05. The post itself calls it creepy. |

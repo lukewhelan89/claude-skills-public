@@ -452,6 +452,27 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Design
 
+### Gemini 4 Neon is real, but "beats Opus 5.5" is anecdote
+_From the [2026-12-07](reviews/2026-12-07.md) review._
+**Source:** @chatgptricks, https://www.instagram.com/p/Dgm2TRrm3C-/
+- **What it actually is:** a carousel with no audio ("swipe for 14 examples")
+  showing demos people built with Google's Gemini 4 Neon: an ASCII voxel game,
+  a Three.js papercraft scroll, a globe showing undersea-cable rerouting, a
+  Blender scene. The caption says developers claim it outperforms Claude Opus
+  5.5 at coding, citing "OpenRouter, developer reports".
+- **Verified (OpenRouter API):** `google/gemini-4-neon` is listed, added
+  2026-11-18, with a 1,048,576-token context, $3 per million input tokens and
+  $15 per million output. Siblings `gemini-4-hydrogen`, `-carbon` and `-argon`
+  are listed too.
+  **Not verified:** the claim that it outperforms Opus 5.5. The post gives no
+  benchmark, only cherry-picked single-prompt demos. Demos like these show how
+  well a model makes visual one-shots, not how it handles multi-file work in an
+  existing codebase.
+- **Takeaway:** this needs no change. If you want to compare, run one real task
+  from an internal tool through it on OpenRouter and judge the diff. Don't
+  switch on the strength of a carousel.
+- **Relevant to:** leadership, design.
+
 ### xtool: build and install iOS apps without Xcode
 _From the [2026-10-22](reviews/2026-10-22.md) review._
 **Source:** @leo.synthes, https://www.instagram.com/p/DesTTFqNgkm/
@@ -607,6 +628,27 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### Gemini 4 Neon is real, but "beats Opus 5.5" is anecdote
+_From the [2026-12-07](reviews/2026-12-07.md) review._
+**Source:** @chatgptricks, https://www.instagram.com/p/Dgm2TRrm3C-/
+- **What it actually is:** a carousel with no audio ("swipe for 14 examples")
+  showing demos people built with Google's Gemini 4 Neon: an ASCII voxel game,
+  a Three.js papercraft scroll, a globe showing undersea-cable rerouting, a
+  Blender scene. The caption says developers claim it outperforms Claude Opus
+  5.5 at coding, citing "OpenRouter, developer reports".
+- **Verified (OpenRouter API):** `google/gemini-4-neon` is listed, added
+  2026-11-18, with a 1,048,576-token context, $3 per million input tokens and
+  $15 per million output. Siblings `gemini-4-hydrogen`, `-carbon` and `-argon`
+  are listed too.
+  **Not verified:** the claim that it outperforms Opus 5.5. The post gives no
+  benchmark, only cherry-picked single-prompt demos. Demos like these show how
+  well a model makes visual one-shots, not how it handles multi-file work in an
+  existing codebase.
+- **Takeaway:** this needs no change. If you want to compare, run one real task
+  from an internal tool through it on OpenRouter and judge the diff. Don't
+  switch on the strength of a carousel.
+- **Relevant to:** leadership, design.
 
 ### ARTEX: the AI pentest framework, and why to scan repo history for secrets
 _From the [2026-12-06](reviews/2026-12-06.md) review._
