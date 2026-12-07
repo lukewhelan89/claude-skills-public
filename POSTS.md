@@ -3,10 +3,15 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-260 posts.
+265 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-08](reviews/2026-12-08.md) | TikTok | [@wellx.tech](https://www.tiktok.com/@wellx.tech/video/7715611415540796705) | Rejected |  |
+| [2026-12-08](reviews/2026-12-08.md) | TikTok | [@samdespo](https://www.tiktok.com/@samdespo/video/7715927863727344917) | Rejected |  |
+| [2026-12-08](reviews/2026-12-08.md) | Instagram | [@aisavvyfounders](https://www.instagram.com/p/Dgp_zVFunR0) | Already covered |  |
+| [2026-12-08](reviews/2026-12-08.md) | Instagram | [@aiwithbibek](https://www.instagram.com/p/Dgoy9UGIkK9) | Worth knowing |  |
+| [2026-12-08](reviews/2026-12-08.md) | Instagram | [@phanik.ig](https://www.instagram.com/p/DgkbdTiI83c) | Already covered |  |
 | [2026-12-07](reviews/2026-12-07.md) | TikTok | [@samdespo](https://www.tiktok.com/@samdespo/video/7714058373255253268) | Already covered |  |
 | [2026-12-07](reviews/2026-12-07.md) | Instagram | [@chatgptricks](https://www.instagram.com/p/Dgm2TRrm3C-) | Worth knowing |  |
 | [2026-12-07](reviews/2026-12-07.md) | Instagram | [@agentic.james](https://www.instagram.com/p/Dgk47FyMTyO) | Rejected |  |

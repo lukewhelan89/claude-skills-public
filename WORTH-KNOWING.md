@@ -629,6 +629,32 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Leadership
 
+### Sharp Search: Claude Code's web fetch struggles on bot-protected pages
+_From the [2026-12-08](reviews/2026-12-08.md) review._
+**Source:** @aiwithbibek, https://www.instagram.com/p/Dgoy9UGIkK9/
+- **What it actually is:** a small MCP server that gives an agent two tools,
+  web search (through a bundled SearXNG) and page fetch returning Markdown, in
+  one Docker container with no browser and no API keys. The post's "8 of 64
+  pages" figure is correct but needs context: the README's 64 pages are a set of
+  **bot-protected** pages chosen by the author, not a random sample of the web.
+  On that set Claude Code's built-in WebSearch/WebFetch fetched 8 (13%),
+  Sharp Search 42 (66%) and hosted Exa 44 (69%). On ordinary pages the built-in
+  tools do much better than the headline suggests.
+- **Verified (GitHub API + README):** `Belluxx/sharp-search`, **926** stars,
+  MIT, created 2026-11-25, pushed 2026-12-06. The README benchmark table matches
+  the post (42/64, 235 MB peak memory, 2 tools, 974 characters of tool
+  definitions, the smallest in the table). The security notes say fetch only
+  connects to public IPs, including after redirects, and the suggested
+  `docker run` is locked down (read-only, all capabilities dropped, 512 MB
+  limit). This is the author's own benchmark; nobody independent has repeated it.
+- **Takeaway:** don't install it now. It needs Docker, which this setup avoids,
+  and when a page blocks WebFetch the in-app browser and Chrome already get
+  through, at a higher token cost. Worth knowing as the fix if blocked pages
+  become a regular pain in an unattended job, where no browser is available.
+  The benchmark is also a handy reference for which fetch MCPs are bloated
+  (Playwright MCP 22k characters of tool definitions, Scrapling 50k).
+- **Relevant to:** leadership.
+
 ### Gemini 4 Neon is real, but "beats Opus 5.5" is anecdote
 _From the [2026-12-07](reviews/2026-12-07.md) review._
 **Source:** @chatgptricks, https://www.instagram.com/p/Dgm2TRrm3C-/
