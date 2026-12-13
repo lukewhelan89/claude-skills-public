@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2026-12-08. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2026-12-13. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
@@ -48,6 +48,7 @@ Posts whose tool or claim was turned down, with the reason. Full context is in t
 
 | Reviewed | Post | Why rejected |
 |---|---|---|
+| [2026-12-13](reviews/2026-12-13.md) | @bishoikhella, https://www.instagram.com/p/DfqxQiPMs1t/ | An ad for a closed paid product, with no repo, no method and no transcript. The frame is one title card. The real version of this (edit with `video-use`, review with `video-analyse`) is already set up. Auto-scheduling client posts from an unattended tool is not something the agency would hand over anyway. |
 | [2026-12-08](reviews/2026-12-08.md) | @samdespo, https://www.tiktok.com/@samdespo/video/7715927863727344917 | **Terms-of-service and account risk.** The repo is real and was on screen: `kalil0321/reverse-api-engineer`, **5,286** stars, MIT, created 2025-12-23, pushed 2026-11-29. It records a site's network traffic in a browser and writes a client for its internal endpoints. Doing that against Instagram, TikTok or Amazon breaks their terms, and running it on logged-in agency or client accounts risks those accounts being restricted. Same category as the scraping tools rejected on earlier days. Social stats should come from the official APIs and the analytics tools already connected, which are allowed and don't break when the site changes. |
 | [2026-12-08](reviews/2026-12-08.md) | @wellx.tech, https://www.tiktok.com/@wellx.tech/video/7715611415540796705 | A recycled homelab listicle with no audio and nothing about Claude Code. The apps are real and well known, but Vaultwarden and Listmonk were already assessed in the 2026-10-16 and 2026-10-25 reviews, and self-hosting a password manager or remote-desktop gateway for the agency adds security work, not savings. There is no setup change here. I didn't look up star counts because nothing here gets a verdict on its own. |
 | [2026-12-07](reviews/2026-12-07.md) | @agentic.james, https://www.instagram.com/p/Dgk47FyMTyO/ | **Terms-of-service risk.** The repo is real: `router-for-me/CLIProxyAPI`, 60,179 stars, MIT, pushed 2026-12-06. It is on screen even though the post gates the link behind "comment proxy". But pooling consumer subscriptions to dodge usage limits, and re-serving them as an API to sandboxes and other machines, is exactly what consumer plan terms forbid. The author says so twice ("definitely not something these companies want you to do"). Running it on business accounts risks a ban on the accounts the work depends on. It would also route session tokens through a third-party proxy. |

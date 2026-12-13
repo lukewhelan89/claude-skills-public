@@ -3,10 +3,18 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-265 posts.
+273 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@itstundeanthony](https://www.instagram.com/p/DgxfwEiIAED) | Adopt |  |
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@cormachdn](https://www.instagram.com/p/Dgx_KpzSKrh) | Already covered |  |
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@decodingai.vs](https://www.instagram.com/p/DguwugrE2nM) | Already covered |  |
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@quiet.fortune](https://www.instagram.com/p/Dgiu2_MN_4C) | Adopt |  |
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@finn.marketer](https://www.instagram.com/p/Dg1ERzNIikd) | Already covered |  |
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@bishoikhella](https://www.instagram.com/p/DfqxQiPMs1t) | Rejected |  |
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@hormozi](https://www.instagram.com/p/DeFATG6umBR) | Adopt |  |
+| [2026-12-10](reviews/2026-12-10.md) | Instagram | [@jens.heitmann](https://www.instagram.com/p/Dgvvi5Txj8U) | Recommended |  |
 | [2026-12-08](reviews/2026-12-08.md) | TikTok | [@wellx.tech](https://www.tiktok.com/@wellx.tech/video/7715611415540796705) | Rejected |  |
 | [2026-12-08](reviews/2026-12-08.md) | TikTok | [@samdespo](https://www.tiktok.com/@samdespo/video/7715927863727344917) | Rejected |  |
 | [2026-12-08](reviews/2026-12-08.md) | Instagram | [@aisavvyfounders](https://www.instagram.com/p/Dgp_zVFunR0) | Already covered |  |
@@ -18,7 +26,7 @@ and the verdict. The review file has the claim, how it was checked and why.
 | [2026-12-06](reviews/2026-12-06.md) | Instagram | [@lostandlucky](https://www.instagram.com/p/DgjOSQ3oj-4) | Worth knowing |  |
 | [2026-12-06](reviews/2026-12-06.md) | Instagram | [@paulaimarketing](https://www.instagram.com/p/DgbOqyOs_Z5) | Worth knowing |  |
 | [2026-12-06](reviews/2026-12-06.md) | Instagram | [@remonbiz](https://www.instagram.com/p/DgY7In7uec3) | Worth knowing |  |
-| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@sebastianhardy_](https://www.instagram.com/p/DgasnJJjBlY) | Rejected |  |
+| [2026-12-02](reviews/2026-12-02.md) | Instagram | [@sebastianhardy_](https://www.instagram.com/p/DgasnJJjBlY) | Rejected | 2026-12-13 |
 | [2026-12-02](reviews/2026-12-02.md) | Instagram | [@angus.sewell](https://www.instagram.com/p/DgaSRQdxhQQ) | Rejected |  |
 | [2026-12-02](reviews/2026-12-02.md) | Instagram | [@paulaimarketing](https://www.instagram.com/p/DgQ7sh0BZVN) | Worth knowing |  |
 | [2026-12-02](reviews/2026-12-02.md) | Instagram | [@itselwaleed](https://www.instagram.com/p/DgLpbR_IKLS) | Rejected |  |
