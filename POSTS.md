@@ -3,10 +3,20 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-274 posts.
+284 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-16](reviews/2026-12-16.md) | TikTok | [@martiendejong_dev](https://www.tiktok.com/@martiendejong_dev/video/7710008406584708384) | Already covered |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@chase.h.ai](https://www.instagram.com/p/Dgy7_uqnMZX) | Adopt |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@nocode.joshua](https://www.instagram.com/p/DgxWJkjhSBn) | Already covered |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@theopenstack](https://www.instagram.com/p/Dgr45NyEZZs) | Already covered |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@danmartell](https://www.instagram.com/p/Dgc1MBLI0Ol) | Adopt |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@chase.h.ai](https://www.instagram.com/p/Dg9JI_gEawn) | Rejected |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@petergriffin.engineer](https://www.instagram.com/p/Dg8XqbIt7nj) | Rejected |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@theaiautomationsociety](https://www.instagram.com/p/Dg8FiI8mVot) | Worth knowing |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@nocode.joshua](https://www.instagram.com/p/Dg7kVGohINU) | Rejected |  |
+| [2026-12-16](reviews/2026-12-16.md) | Instagram | [@skool_com](https://www.instagram.com/p/Den4ud4sOgC) | Rejected |  |
 | [2026-12-14](reviews/2026-12-14.md) | TikTok | [@your.aimentor](https://www.tiktok.com/@your.aimentor/video/7713284702970416414) | Rejected |  |
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@itstundeanthony](https://www.instagram.com/p/DgxfwEiIAED) | Adopt |  |
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@cormachdn](https://www.instagram.com/p/Dgx_KpzSKrh) | Already covered |  |
