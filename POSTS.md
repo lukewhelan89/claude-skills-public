@@ -3,10 +3,11 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-284 posts.
+285 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-17](reviews/2026-12-17.md) | Instagram | [@torsten.roscoe](https://www.instagram.com/p/DhA5iV2MQM4) | Adopt |  |
 | [2026-12-16](reviews/2026-12-16.md) | TikTok | [@martiendejong_dev](https://www.tiktok.com/@martiendejong_dev/video/7710008406584708384) | Already covered |  |
 | [2026-12-16](reviews/2026-12-16.md) | Instagram | [@chase.h.ai](https://www.instagram.com/p/Dgy7_uqnMZX) | Adopt |  |
 | [2026-12-16](reviews/2026-12-16.md) | Instagram | [@nocode.joshua](https://www.instagram.com/p/DgxWJkjhSBn) | Already covered |  |
@@ -21,7 +22,7 @@ and the verdict. The review file has the claim, how it was checked and why.
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@itstundeanthony](https://www.instagram.com/p/DgxfwEiIAED) | Adopt |  |
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@cormachdn](https://www.instagram.com/p/Dgx_KpzSKrh) | Already covered |  |
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@decodingai.vs](https://www.instagram.com/p/DguwugrE2nM) | Already covered |  |
-| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@quiet.fortune](https://www.instagram.com/p/Dgiu2_MN_4C) | Adopt |  |
+| [2026-12-13](reviews/2026-12-13.md) | Instagram | [@quiet.fortune](https://www.instagram.com/p/Dgiu2_MN_4C) | Adopt | 2026-12-17 |
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@finn.marketer](https://www.instagram.com/p/Dg1ERzNIikd) | Already covered |  |
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@bishoikhella](https://www.instagram.com/p/DfqxQiPMs1t) | Rejected |  |
 | [2026-12-13](reviews/2026-12-13.md) | Instagram | [@hormozi](https://www.instagram.com/p/DeFATG6umBR) | Adopt |  |
@@ -53,7 +54,7 @@ and the verdict. The review file has the claim, how it was checked and why.
 | [2026-12-02](reviews/2026-12-02.md) | Instagram | [@ethanvance.ai](https://www.instagram.com/p/Df-WNmAt1mj) | Rejected |  |
 | [2026-12-02](reviews/2026-12-02.md) | Instagram | [@chatgptricks](https://www.instagram.com/p/Df-VltrHRKC) | Rejected |  |
 | [2026-12-02](reviews/2026-12-02.md) | Instagram | [@codrkai](https://www.instagram.com/p/Deu3gIvPcZg) | Worth knowing |  |
-| [2026-11-15](reviews/2026-11-15.md) | Instagram | [@angus.sewell](https://www.instagram.com/p/Dfr-53Pt5Bm) | Rejected |  |
+| [2026-11-15](reviews/2026-11-15.md) | Instagram | [@angus.sewell](https://www.instagram.com/p/Dfr-53Pt5Bm) | Rejected | 2026-12-17 |
 | [2026-11-15](reviews/2026-11-15.md) | Instagram | [@bybetterhuman](https://www.instagram.com/p/DfkvAQFMGI4) | Worth knowing |  |
 | [2026-11-15](reviews/2026-11-15.md) | Instagram | [@tism.maxxing](https://www.instagram.com/p/DfghxaLt3Ey) | Worth knowing |  |
 | [2026-11-15](reviews/2026-11-15.md) | Instagram | [@iancreates.mp4](https://www.instagram.com/p/DfYrjUmAHPt) | Rejected |  |
