@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "skills": [
     {
       "name": "video-use",
@@ -142,6 +142,18 @@
       "installed": "2026-09-16"
     },
     {
+      "name": "google-analytics-mcp",
+      "what": "Google's own MCP server for GA4 — reports, realtime data and account/property info via the Admin and Data APIs; stdio locally or multi-tenant HTTP with OAuth",
+      "repo": "googleanalytics/google-analytics-mcp",
+      "source_url": "https://www.instagram.com/p/DgvJia0CJHx/",
+      "stars": 4002,
+      "verified": "partially — GitHub search API 2026-12-18: 4,002 stars, 822 forks, Apache-2.0, created 2025-07-16, pushed 2026-12-14, 8 open issues, under Google's own `googleanalytics` org. Repo CONTENTS were NOT read: this session's GitHub access is scoped to lukewhelan89/claude-skills and repos/{owner}/{repo} returns 403, so the tool surface is taken from the repo description only.",
+      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
+      "confidence_score": 7,
+      "note": "MCP server, not a ~/.claude/skills directory. Connect READ-ONLY against one internal property first, never a client one. Not recommended for install until scanned.",
+      "install": "not yet — scan first; then see https://github.com/googleanalytics/google-analytics-mcp"
+    },
+    {
       "name": "presenton",
       "what": "Prompt-to-deck generation, exports straight to PowerPoint",
       "repo": "presenton/presenton",
@@ -252,6 +264,18 @@
       "installed": "2026-10-05"
     },
     {
+      "name": "mcp-gsc",
+      "what": "Google Search Console MCP server aimed at SEO work — search performance, queries and URL inspection inside Claude",
+      "repo": "AminForou/mcp-gsc",
+      "source_url": "https://www.instagram.com/p/DgvJia0CJHx/",
+      "stars": 2431,
+      "verified": "partially — GitHub search API 2026-12-18: 2,431 stars, 314 forks, MIT, created 2025-03-14, pushed 2026-12-09, 10 open issues. Third-party, NOT first-party Google (unlike the other two added this run); the source slide misspells the owner as 'AminForoou'. Repo contents not read (403, scoped session).",
+      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
+      "confidence_score": 6,
+      "note": "MCP server, not a ~/.claude/skills directory. Third-party code holding a Search Console OAuth grant — scan before it sees any property. Lowest priority of the three.",
+      "install": "not yet — scan first; then see https://github.com/AminForou/mcp-gsc"
+    },
+    {
       "name": "here.now",
       "what": "Zero-config static web hosting for AI agents — agent publishes a file/site via HTTP API and gets a live URL in seconds; used in source post to host a timestamped-comment video review page for a Claude Code editing loop",
       "repo": null,
@@ -285,6 +309,29 @@
       "note": "Possible local replacement for ElevenLabs in video-use. Own or consented voices only."
     },
     {
+      "name": "youtube-agent",
+      "what": "11 YouTube skills (/yt-script, /yt-package, /yt-edit, /yt-retention, /yt-viral, /yt-shorts, /yt-seo, /yt-chapters, /yt-comment, /yt-plan, /yt-audit) plus 6 stdlib Python linters. Drafts only, never publishes",
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "source_url": "https://www.instagram.com/p/DeT7W1WvEVO/",
+      "stars": 1008,
+      "verified": "partially — GitHub API 2026-10-11: 1,008 stars, MIT, created 2026-09-16, ONE commit and no pushes since. README matches the reel's 11 skills / 21 hook formulas / virality skill but contradicts its 'runs your channel / edits the video / handles comments' claims (it drafts and you upload). SkillSpector --no-llm 10/100 LOW, SAFE; 6 MEDIUM 'Rogue Agent' hits are all on the word 'write' in SKILL.md headings (false positives). The Python tools import stdlib only and make no network calls.",
+      "confidence_score": 5,
+      "install": "/plugin marketplace add Jakeschincariol/youtube-agent-skill && /plugin install youtube-agent",
+      "note": "This installs as a plugin, not a ~/.claude/skills directory. Only worth it if you or a client actually run YouTube. It's a single-commit repo, so re-check it before installing."
+    },
+    {
+      "name": "google-ads-mcp",
+      "what": "Google's own MCP server for Google Ads — campaign and performance data in Claude without manual exports",
+      "repo": "googleads/google-ads-mcp",
+      "source_url": "https://www.instagram.com/p/DgvJia0CJHx/",
+      "stars": 1319,
+      "verified": "partially — GitHub search API 2026-12-18: 1,319 stars, 416 forks, Apache-2.0, created 2025-10-03, pushed 2026-12-16, 14 open issues, under Google's own `googleads` org (no repo description set). Repo contents not read (403, scoped session), so whether it exposes write operations is UNCHECKED.",
+      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
+      "confidence_score": 5,
+      "note": "MCP server, not a ~/.claude/skills directory. Deliberately ranked below the analytics server: this one connects to live ad accounts and its write surface has not been checked. Leave it until the analytics server has run clean read-only for a month. Supersedes AgriciDaniel/claude-ads, rejected 2026-10-21 on its security scan.",
+      "install": "not yet — scan first; then see https://github.com/googleads/google-ads-mcp"
+    },
+    {
       "name": "i-have-adhd",
       "what": "Anti-preamble output skill — action-first, numbered steps, no closers, caps lists at 5 items",
       "repo": "ayghri/i-have-adhd",
@@ -295,17 +342,6 @@
       "note": "Overlaps existing global instructions (short/concise responses, no trailing summaries). Two rules not currently covered anywhere: cap lists at 5 items, restate state every turn. Borderline, not a firm recommendation — see review-2026-08-30.md Skill-only install on purpose: the plugin route adds always-on hooks that were not scanned. Previous install command cloned the whole repo, leaving SKILL.md two levels too deep (fixed 2026-10-13).",
       "install": "git clone --depth 1 https://github.com/ayghri/i-have-adhd /tmp/i-have-adhd && cp -r /tmp/i-have-adhd/skills/i-have-adhd ~/.claude/skills/i-have-adhd",
       "installed": "2026-10-14"
-    },
-    {
-      "name": "youtube-agent",
-      "what": "11 YouTube skills (/yt-script, /yt-package, /yt-edit, /yt-retention, /yt-viral, /yt-shorts, /yt-seo, /yt-chapters, /yt-comment, /yt-plan, /yt-audit) plus 6 stdlib Python linters. Drafts only, never publishes",
-      "repo": "Jakeschincariol/youtube-agent-skill",
-      "source_url": "https://www.instagram.com/p/DeT7W1WvEVO/",
-      "stars": 1008,
-      "verified": "partially — GitHub API 2026-10-11: 1,008 stars, MIT, created 2026-09-16, ONE commit and no pushes since. README matches the reel's 11 skills / 21 hook formulas / virality skill but contradicts its 'runs your channel / edits the video / handles comments' claims (it drafts and you upload). SkillSpector --no-llm 10/100 LOW, SAFE; 6 MEDIUM 'Rogue Agent' hits are all on the word 'write' in SKILL.md headings (false positives). The Python tools import stdlib only and make no network calls.",
-      "confidence_score": 5,
-      "install": "/plugin marketplace add Jakeschincariol/youtube-agent-skill && /plugin install youtube-agent",
-      "note": "This installs as a plugin, not a ~/.claude/skills directory. Only worth it if you or a client actually run YouTube. It's a single-commit repo, so re-check it before installing."
     }
   ]
 }

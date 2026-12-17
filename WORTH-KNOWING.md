@@ -8,6 +8,56 @@ Grouped by who it's most relevant to; an entry can appear more than once.
 
 ## Social
 
+### Meta's Muse Video 2 is real; the $1.30 and the reference-matching are not what they look like
+_From the [2026-12-18](reviews/2026-12-18.md) review._
+**Source:** @sanji.chien, https://www.instagram.com/p/DhBxpXURBL5/
+**What it actually is.** Muse Video 2 is a real Meta video model and it did land
+on Higgsfield in the days before this post. The post's framing around it is
+wrong in three specific, checkable ways:
+- *"Just an hour ago, Meta dropped its first AI video model."* Meta introduced
+  Muse Video alongside Muse Image on **7 July 2026**, as an early preview in
+  closed beta. This is version two of a model that is five months old, not a
+  first release.
+- *"30 credits, which is just $1.30 … per full 30-second video."* Higgsfield's
+  own launch post prices Muse Video 2.0 at **1 credit per second as a promotion
+  that ends 22 December 2026**; the standard rate in Higgsfield's own access
+  guide is **2.75 credits per second**. So the 30-credits-per-30-seconds figure
+  is true for four more days and roughly triples after that. Anyone quoting
+  $1.30 in January will be wrong by about 3×.
+- *"Someone gave it one viral reel as a reference and told it to match that exact
+  edit on raw footage."* This is the claim the whole post rests on and it is
+  **unverified**. Nothing found describes reference-driven *re-editing of your
+  own footage*; the model is described as multi-shot generation with native
+  audio and 30-second clips. The post's own screen recording shows a References
+  panel beside a prompt box reading "Describe the scene in natural language" —
+  that is generation conditioned on a reference, which is not the same job as
+  editing footage you shot. The comparison against a $300 human editor therefore
+  compares two different jobs.
+The Higgsfield MCP connector is real (`mcp.higgsfield.ai/mcp`, OAuth, no API
+key). Two caveats worth knowing before anyone costs it out: it requires an
+active paid Higgsfield plan, and generations run through the connector **deduct
+credits even on plans whose on-site generations are unlimited**. The "connect it
+to Claude and it's $1.30" arithmetic quietly assumes neither of those.
+**Verified:** Meta's July 2026 Muse Image/Muse Video announcement and the
+Higgsfield launch and pricing pages were checked via search; higgsfield.ai
+itself could not be opened from this environment (blocked by the session's
+network policy), so the credit figures come from Higgsfield's own quoted launch
+and access-guide text rather than from a page this run loaded. Flagged as such.
+**Takeaway:** the model is real and worth knowing by name when a client asks.
+The economics in this post are a four-day promotional window presented as a
+permanent price, and the capability that would actually matter to a production
+team — hand it a reference edit, get your own rushes cut to match — is the one
+part nobody has demonstrated. Don't repeat the $1.30 figure after 22 December.
+Re-priced on the revisit queue.
+The post also runs a growth stunt alongside it: a brand-new undisclosed account
+posting five AI-generated reels a day for seven days, pitched as a "UGC content
+factory". That part is not worth copying on a client account. Volume AI
+posting with no disclosure is the same authenticity exposure this queue has
+rejected before, and it is a worse trade when the account carries a client's
+name rather than a creator's.
+**Relevant to:** video, social, leadership.
+---
+
 ### Claude video-editing repo roundups: the useful parts
 _From the [2026-12-02](reviews/2026-12-02.md) review._
 **Sources:** @getintoai, https://www.instagram.com/p/DgLSyhCE52l/;
@@ -209,6 +259,56 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** social, leadership.
 
 ## Video
+
+### Meta's Muse Video 2 is real; the $1.30 and the reference-matching are not what they look like
+_From the [2026-12-18](reviews/2026-12-18.md) review._
+**Source:** @sanji.chien, https://www.instagram.com/p/DhBxpXURBL5/
+**What it actually is.** Muse Video 2 is a real Meta video model and it did land
+on Higgsfield in the days before this post. The post's framing around it is
+wrong in three specific, checkable ways:
+- *"Just an hour ago, Meta dropped its first AI video model."* Meta introduced
+  Muse Video alongside Muse Image on **7 July 2026**, as an early preview in
+  closed beta. This is version two of a model that is five months old, not a
+  first release.
+- *"30 credits, which is just $1.30 … per full 30-second video."* Higgsfield's
+  own launch post prices Muse Video 2.0 at **1 credit per second as a promotion
+  that ends 22 December 2026**; the standard rate in Higgsfield's own access
+  guide is **2.75 credits per second**. So the 30-credits-per-30-seconds figure
+  is true for four more days and roughly triples after that. Anyone quoting
+  $1.30 in January will be wrong by about 3×.
+- *"Someone gave it one viral reel as a reference and told it to match that exact
+  edit on raw footage."* This is the claim the whole post rests on and it is
+  **unverified**. Nothing found describes reference-driven *re-editing of your
+  own footage*; the model is described as multi-shot generation with native
+  audio and 30-second clips. The post's own screen recording shows a References
+  panel beside a prompt box reading "Describe the scene in natural language" —
+  that is generation conditioned on a reference, which is not the same job as
+  editing footage you shot. The comparison against a $300 human editor therefore
+  compares two different jobs.
+The Higgsfield MCP connector is real (`mcp.higgsfield.ai/mcp`, OAuth, no API
+key). Two caveats worth knowing before anyone costs it out: it requires an
+active paid Higgsfield plan, and generations run through the connector **deduct
+credits even on plans whose on-site generations are unlimited**. The "connect it
+to Claude and it's $1.30" arithmetic quietly assumes neither of those.
+**Verified:** Meta's July 2026 Muse Image/Muse Video announcement and the
+Higgsfield launch and pricing pages were checked via search; higgsfield.ai
+itself could not be opened from this environment (blocked by the session's
+network policy), so the credit figures come from Higgsfield's own quoted launch
+and access-guide text rather than from a page this run loaded. Flagged as such.
+**Takeaway:** the model is real and worth knowing by name when a client asks.
+The economics in this post are a four-day promotional window presented as a
+permanent price, and the capability that would actually matter to a production
+team — hand it a reference edit, get your own rushes cut to match — is the one
+part nobody has demonstrated. Don't repeat the $1.30 figure after 22 December.
+Re-priced on the revisit queue.
+The post also runs a growth stunt alongside it: a brand-new undisclosed account
+posting five AI-generated reels a day for seven days, pitched as a "UGC content
+factory". That part is not worth copying on a client account. Volume AI
+posting with no disclosure is the same authenticity exposure this queue has
+rejected before, and it is a worse trade when the account carries a client's
+name rather than a creator's.
+**Relevant to:** video, social, leadership.
+---
 
 ### Claude video-editing repo roundups: the useful parts
 _From the [2026-12-02](reviews/2026-12-02.md) review._
@@ -628,6 +728,119 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### Meta's Muse Video 2 is real; the $1.30 and the reference-matching are not what they look like
+_From the [2026-12-18](reviews/2026-12-18.md) review._
+**Source:** @sanji.chien, https://www.instagram.com/p/DhBxpXURBL5/
+**What it actually is.** Muse Video 2 is a real Meta video model and it did land
+on Higgsfield in the days before this post. The post's framing around it is
+wrong in three specific, checkable ways:
+- *"Just an hour ago, Meta dropped its first AI video model."* Meta introduced
+  Muse Video alongside Muse Image on **7 July 2026**, as an early preview in
+  closed beta. This is version two of a model that is five months old, not a
+  first release.
+- *"30 credits, which is just $1.30 … per full 30-second video."* Higgsfield's
+  own launch post prices Muse Video 2.0 at **1 credit per second as a promotion
+  that ends 22 December 2026**; the standard rate in Higgsfield's own access
+  guide is **2.75 credits per second**. So the 30-credits-per-30-seconds figure
+  is true for four more days and roughly triples after that. Anyone quoting
+  $1.30 in January will be wrong by about 3×.
+- *"Someone gave it one viral reel as a reference and told it to match that exact
+  edit on raw footage."* This is the claim the whole post rests on and it is
+  **unverified**. Nothing found describes reference-driven *re-editing of your
+  own footage*; the model is described as multi-shot generation with native
+  audio and 30-second clips. The post's own screen recording shows a References
+  panel beside a prompt box reading "Describe the scene in natural language" —
+  that is generation conditioned on a reference, which is not the same job as
+  editing footage you shot. The comparison against a $300 human editor therefore
+  compares two different jobs.
+The Higgsfield MCP connector is real (`mcp.higgsfield.ai/mcp`, OAuth, no API
+key). Two caveats worth knowing before anyone costs it out: it requires an
+active paid Higgsfield plan, and generations run through the connector **deduct
+credits even on plans whose on-site generations are unlimited**. The "connect it
+to Claude and it's $1.30" arithmetic quietly assumes neither of those.
+**Verified:** Meta's July 2026 Muse Image/Muse Video announcement and the
+Higgsfield launch and pricing pages were checked via search; higgsfield.ai
+itself could not be opened from this environment (blocked by the session's
+network policy), so the credit figures come from Higgsfield's own quoted launch
+and access-guide text rather than from a page this run loaded. Flagged as such.
+**Takeaway:** the model is real and worth knowing by name when a client asks.
+The economics in this post are a four-day promotional window presented as a
+permanent price, and the capability that would actually matter to a production
+team — hand it a reference edit, get your own rushes cut to match — is the one
+part nobody has demonstrated. Don't repeat the $1.30 figure after 22 December.
+Re-priced on the revisit queue.
+The post also runs a growth stunt alongside it: a brand-new undisclosed account
+posting five AI-generated reels a day for seven days, pitched as a "UGC content
+factory". That part is not worth copying on a client account. Volume AI
+posting with no disclosure is the same authenticity exposure this queue has
+rejected before, and it is a worse trade when the account carries a client's
+name rather than a creator's.
+**Relevant to:** video, social, leadership.
+---
+
+### Freefall: a two-day-old, unsigned agent that controls your Mac
+_From the [2026-12-18](reviews/2026-12-18.md) review._
+**Source:** @jk_the_professor, https://www.instagram.com/p/DhBtOyTtL3x/
+**What it actually is.** `walidboulanouar/freefall` — "The #1 open-source
+alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS
+that works with any model." You hold a shortcut, speak, and it sees your screen
+and operates your apps: opens things, searches, types, drafts email.
+**Verified** (GitHub API, 2026-12-18): 25,678 stars, 4,539 forks, MIT,
+**created 2026-12-15 — three days old**, pushed today, **1,636 open issues**.
+The comparison table in the caption is mostly right and wrong in one place:
+- free vs $100/month — consistent with what the repo and the post show; the
+  $100 figure for the commercial product was not independently checked.
+- open source vs closed — correct, MIT.
+- your choice of model vs one vendor — the repo's own description says "works
+  with any model".
+- *"Works on: Mac, plus Windows and Linux previews"* — **not for this repo.**
+  The Windows/Linux client is a **different project by a different author**
+  (`colonelpanic8/freefall`, 186 stars). The caption merges them into one
+  product. Anyone following the post to a Windows machine is being sent to
+  something else.
+**Takeaway: do not install this yet, and the reason is not the star count.**
+A voice-and-screen agent is the highest-privilege software you can run — it sees
+everything on screen, including client accounts and anything in a password
+manager, and it generates input events. This one is three days old, carries
+1,636 open issues, and the release page shown in the post walks you through
+*bypassing macOS Gatekeeper* because the app isn't signed with an Apple
+Developer ID. Twenty-five thousand stars in three days is a measure of
+attention, not of review. Re-check in a month: by then it either has
+notarisation, a release cadence and a triaged issue list, or it doesn't.
+On the revisit queue for 2027-01-18.
+**Relevant to:** leadership, leadership.
+---
+
+### OpenMausBot: the open-source bot-roster pattern, verified
+_From the [2026-12-18](reviews/2026-12-18.md) review._
+**Source:** @bestapps.ai, https://www.instagram.com/p/DgXWcMfjdam/
+**What it actually is.** `milind-soni/OpenMausBot` — "Open-source Grok Bot
+alternative with a virtual machine that bots can use". The pitch: your bots live
+in a chat app like contacts, you text one a job, it works on its own computer and
+asks before anything risky, running on an AI login you already have.
+**Verified** (GitHub API, 2026-12-18): **32,688 stars** (the post claims 29K,
+which was likely right when it was posted), 4,731 forks, **Apache-2.0** as
+claimed, created 2026-08-11, pushed today, 1,545 open issues. So the two hard
+claims in the caption — open source, Apache-2.0, ~29K stars — check out, and the
+repo is four months old rather than brand new.
+The soft claims do **not** check out from here and are not repeated as fact:
+"your data stays on your machine", "runs on the Claude, ChatGPT or Grok login
+you already have", and the approval gate. This session's GitHub access is scoped
+to this repository, so the API answers search queries but refuses to serve the
+repo's files — the README could not be read and no scan could be run. The
+screenshot in the post that is supposed to show the model picker is a different
+product's interface.
+**Takeaway:** worth knowing as the reference implementation of a pattern that
+keeps appearing in this queue — a roster of named, addressable agents, each with
+its own machine and its own approvals, driven from a chat window. That shape is
+more interesting than any individual bundle, and it is the same shape as the
+adopt item already in the queue about one constraint-bot per business. Not an
+install candidate on a machine that holds client access, and not scannable from
+here. Folded into the 2027-01-18 revisit with Freefall — same question, same
+month.
+**Relevant to:** leadership, leadership.
+---
 
 ### Sharp Search: Claude Code's web fetch struggles on bot-protected pages
 _From the [2026-12-08](reviews/2026-12-08.md) review._

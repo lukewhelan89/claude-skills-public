@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2026-12-17. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2026-12-18. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
@@ -31,16 +31,19 @@ Confidence is out of 10.
 | **meetily** | 7 | Local meeting transcription with summary and action items; audio never leaves the machine |  |
 | **hyperframes** | 7 | HTML-to-MP4 motion graphics for agents (HeyGen, open-sourced). Already trialled locally in a local trial folder |  |
 | **heyform** | 7 | Self-hosted open-source form builder — consent-capturing inbound lead capture | AGPL-3.0: exposing a MODIFIED version as a client-facing service triggers the network copyleft clause |
+| **google-analytics-mcp** | 7 | Google's own MCP server for GA4 — reports, realtime data and account/property info via the Admin and Data APIs; stdio locally or multi-tenant HTTP with OAuth | MCP server, not a ~/.claude/skills directory. Connect READ-ONLY against one internal property first, never a client one. Not recommended for install until scanned. |
 | **presenton** | 6 | Prompt-to-deck generation, exports straight to PowerPoint |  |
 | **harper** | 6 | Offline grammar checker by Automattic; fits the reword-don't-rewrite rule |  |
 | **libredesk** | 6 | Self-hosted support desk, email + live chat, single Go binary | AGPL-3.0; young project (79 open issues) — fine internally, don't put client SLAs on it yet |
 | **maxun** | 6 | No-code web scraping/extraction — for competitor and campaign research, not contact harvesting | AGPL-3.0. Legitimacy depends entirely on target: public research fine, contact harvesting is Spam Act exposure |
 | **pyvideotrans** | 6 | Transcribes, translates and AI-dubs a finished video into another language — multi-language repurposing for content | Fills a real gap — video-use (already installed) transcribes/edits but doesn't translate or dub. Standalone tool, not a Claude Code skill. |
 | **video2x** | 6 | ML-based video super-resolution and frame interpolation — fixes low-res/choppy footage | Fills a gap video-use doesn't cover (no upscaling/interpolation). AGPL-3.0 — fine for internal use, flag if ever redistributed as a modified service. |
+| **mcp-gsc** | 6 | Google Search Console MCP server aimed at SEO work — search performance, queries and URL inspection inside Claude | MCP server, not a ~/.claude/skills directory. Third-party code holding a Search Console OAuth grant — scan before it sees any property. Lowest priority of the three. |
 | **here.now** | 5 | Zero-config static web hosting for AI agents — agent publishes a file/site via HTTP API and gets a live URL in seconds; used in source post to host a timestamped-comment video review page for a Claude Code editing loop | Flagged, not a firm recommendation — real and potentially useful as an upgrade to the video-use skill's chat-based review loop, but recommending it on the strength of the false Vercel claim would be the wrong reason. See review-2026-09-01.md. |
 | **ponytail** | 5 | Plugin that forces a YAGNI/stdlib/native/dependency/one-line ladder before writing code, plus a `ponytail:` comment convention for flagging deliberate corner-cuts with their upgrade path | Overlaps heavily with rules already in ~/.claude/CLAUDE.md (YAGNI, no premature abstraction). Only net-new piece is the ponytail: comment convention for flagged corner-cuts. Borderline, not a firm recommendation — see review-2026-08-30.md |
 | **voicebox** | 5 | Local open-source voice studio: voice cloning from a few seconds of audio, TTS in 23 languages, dictation | Possible local replacement for ElevenLabs in video-use. Own or consented voices only. |
 | **youtube-agent** | 5 | 11 YouTube skills (/yt-script, /yt-package, /yt-edit, /yt-retention, /yt-viral, /yt-shorts, /yt-seo, /yt-chapters, /yt-comment, /yt-plan, /yt-audit) plus 6 stdlib Python linters. Drafts only, never publishes | This installs as a plugin, not a ~/.claude/skills directory. Only worth it if you or a client actually run YouTube. It's a single-commit repo, so re-check it before installing. |
+| **google-ads-mcp** | 5 | Google's own MCP server for Google Ads — campaign and performance data in Claude without manual exports | MCP server, not a ~/.claude/skills directory. Deliberately ranked below the analytics server: this one connects to live ad accounts and its write surface has not been checked. Leave it until the analytics server has run clean read-only for a month. Supersedes AgriciDaniel/claude-ads, rejected 2026-10-21 on its security scan. |
 
 ## Rejected
 

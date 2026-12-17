@@ -3,11 +3,19 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-285 posts.
+293 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
-| [2026-12-17](reviews/2026-12-17.md) | Instagram | [@torsten.roscoe](https://www.instagram.com/p/DhA5iV2MQM4) | Adopt |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@sanji.chien](https://www.instagram.com/p/DhBxpXURBL5) | Worth knowing |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@jk_the_professor](https://www.instagram.com/p/DhBtOyTtL3x) | Worth knowing |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@maximus2himself](https://www.instagram.com/p/DhBmabYT3mA) | Adopt |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@aiagently](https://www.instagram.com/p/DgvJia0CJHx) | Adopt |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@shwetacreates](https://www.instagram.com/p/Dgch07IESIB) | Already covered |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@bestapps.ai](https://www.instagram.com/p/DgXWcMfjdam) | Worth knowing |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@iamaayushswamy](https://www.instagram.com/p/DgVZDlTTj8p) | Adopt |  |
+| [2026-12-18](reviews/2026-12-18.md) | Instagram | [@sanji.chien](https://www.instagram.com/p/Dg300y5tz-P) | Recommended |  |
+| [2026-12-17](reviews/2026-12-17.md) | Instagram | [@torsten.roscoe](https://www.instagram.com/p/DhA5iV2MQM4) | Adopt | 2026-12-18 |
 | [2026-12-16](reviews/2026-12-16.md) | TikTok | [@martiendejong_dev](https://www.tiktok.com/@martiendejong_dev/video/7710008406584708384) | Already covered |  |
 | [2026-12-16](reviews/2026-12-16.md) | Instagram | [@chase.h.ai](https://www.instagram.com/p/Dgy7_uqnMZX) | Adopt |  |
 | [2026-12-16](reviews/2026-12-16.md) | Instagram | [@nocode.joshua](https://www.instagram.com/p/DgxWJkjhSBn) | Already covered |  |
