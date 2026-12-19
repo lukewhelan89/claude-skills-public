@@ -47,16 +47,6 @@
       "installed": "2026-08-27"
     },
     {
-      "name": "claude-seo",
-      "what": "Technical SEO audit skill (crawlability, schema, internal links) with 25 sub-skills + 18 specialist agents, built for agencies running multiple client sites",
-      "repo": "AgriciDaniel/claude-seo",
-      "source_url": "https://www.instagram.com/p/DcZaWTqjgH2/",
-      "stars": 14998,
-      "verified": "yes — GitHub API: 14998 stars (claimed ~15k), on-screen GitHub UI matches transcript metric-for-metric",
-      "confidence_score": 8,
-      "install": "git clone https://github.com/AgriciDaniel/claude-seo ~/.claude/skills/claude-seo"
-    },
-    {
       "name": "video-shotcraft",
       "what": "Claude Code skill turning product screenshots into cinematic video via Remotion; 152 documented shots",
       "repo": "Vincentwei1021/video-shotcraft",

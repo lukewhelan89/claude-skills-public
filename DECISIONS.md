@@ -25,7 +25,6 @@ Confidence is out of 10.
 
 | Skill | Confidence | What | Notes |
 |---|---|---|---|
-| **claude-seo** | 8 | Technical SEO audit skill (crawlability, schema, internal links) with 25 sub-skills + 18 specialist agents, built for agencies running multiple client sites |  |
 | **video-shotcraft** | 8 | Claude Code skill turning product screenshots into cinematic video via Remotion; 152 documented shots |  |
 | **Agent-Reach** | 7 | Cross-platform search/read CLI for agents — Twitter, Reddit, GitHub, YouTube, Instagram, LinkedIn, no paid APIs |  |
 | **meetily** | 7 | Local meeting transcription with summary and action items; audio never leaves the machine |  |
