@@ -3,10 +3,13 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-293 posts.
+296 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-20](reviews/2026-12-20.md) | Instagram | [@sneakylarper](https://www.instagram.com/p/DhGgPPeJaXx) | Worth knowing |  |
+| [2026-12-20](reviews/2026-12-20.md) | Instagram | [@realrileybrown](https://www.instagram.com/p/DhEqFo3BaZI) | Adopt |  |
+| [2026-12-20](reviews/2026-12-20.md) | Instagram | [@duncanrogoff](https://www.instagram.com/p/DhDCXr0D6vR) | Already covered |  |
 | [2026-12-18](reviews/2026-12-18.md) | Instagram | [@sanji.chien](https://www.instagram.com/p/DhBxpXURBL5) | Worth knowing |  |
 | [2026-12-18](reviews/2026-12-18.md) | Instagram | [@jk_the_professor](https://www.instagram.com/p/DhBtOyTtL3x) | Worth knowing |  |
 | [2026-12-18](reviews/2026-12-18.md) | Instagram | [@maximus2himself](https://www.instagram.com/p/DhBmabYT3mA) | Adopt |  |

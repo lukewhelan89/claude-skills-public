@@ -729,6 +729,29 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Leadership
 
+### Magnitude — a local inference engine that spills a model across GPU, RAM and SSD
+_From the [2026-12-20](reviews/2026-12-20.md) review._
+**Source:** @sneakylarper, https://www.instagram.com/p/DhGgPPeJaXx/
+Covered by **genre rule 3** (local-model explainers: judged six times, zero
+yield, nothing here runs a local model). One line, per the rule, plus the
+identification the rule does not cover: the tool is `magnitudedev/magnitude` —
+22,925 stars, Apache-2.0, created 2026-06-12, pushed 2026-12-19 (GitHub search
+API, 2026-12-19); the caption's "over 21,000" and the 21.2k on screen are both
+behind the current count rather than inflated, which is the unusual direction.
+The post is honest about the headline claim it sells: the 552B model on a 32 GB
+Mac mini runs at roughly 4 tokens/second and wants about 249 GB of free SSD, and
+the on-screen table bears that out — its own numbers fall from 578 tok/s at the
+small end to 4 at the large one. The rule's escape hatch is a requirement that
+content must not leave the machine, and no such requirement is written down
+here, so nothing changes.
+One cross-reference rather than a new item: the open revisit on a small free
+local model backing a suggest-only feature (due 2027-01-15) is about a *model*;
+this is the *runner* that would host it. If that revisit ever lands, this is how
+it would run, and the SSD-spill trick is what makes it plausible on hardware
+that already exists.
+**Relevant to:** leadership.
+---
+
 ### Meta's Muse Video 2 is real; the $1.30 and the reference-matching are not what they look like
 _From the [2026-12-18](reviews/2026-12-18.md) review._
 **Source:** @sanji.chien, https://www.instagram.com/p/DhBxpXURBL5/
