@@ -47,46 +47,6 @@
       "installed": "2026-08-27"
     },
     {
-      "name": "video-shotcraft",
-      "what": "Claude Code skill turning product screenshots into cinematic video via Remotion; 152 documented shots",
-      "repo": "Vincentwei1021/video-shotcraft",
-      "source_url": "https://www.instagram.com/p/DbKk4D5NBsk/",
-      "stars": 6238,
-      "verified": "yes — GitHub API: 6238 stars, created 2026-07-19",
-      "confidence_score": 8,
-      "install": "git clone https://github.com/Vincentwei1021/video-shotcraft ~/.claude/skills/video-shotcraft"
-    },
-    {
-      "name": "Agent-Reach",
-      "what": "Cross-platform search/read CLI for agents — Twitter, Reddit, GitHub, YouTube, Instagram, LinkedIn, no paid APIs",
-      "repo": "Panniantong/Agent-Reach",
-      "source_url": "https://www.tiktok.com/@brennan_wells/video/7658483093816331534",
-      "stars": 74805,
-      "verified": "yes — GitHub API: 74805 stars (claimed 38k at post time, grown substantially since)",
-      "confidence_score": 7,
-      "install": "see https://github.com/Panniantong/Agent-Reach (CLI tool, not a ~/.claude/skills drop-in)"
-    },
-    {
-      "name": "meetily",
-      "what": "Local meeting transcription with summary and action items; audio never leaves the machine",
-      "repo": "Zackriya-Solutions/meetily",
-      "source_url": "https://www.instagram.com/p/Db_NfRmDFXd/",
-      "stars": 29428,
-      "verified": "yes — GitHub API: 29428 stars",
-      "confidence_score": 7,
-      "install": "see https://github.com/Zackriya-Solutions/meetily (app, not a Claude skill)"
-    },
-    {
-      "name": "hyperframes",
-      "what": "HTML-to-MP4 motion graphics for agents (HeyGen, open-sourced). Already trialled locally in a local trial folder",
-      "repo": "heygen-com/hyperframes",
-      "source_url": "https://www.instagram.com/p/DZv8-rvkZ9E/",
-      "stars": 42789,
-      "verified": "yes — GitHub API: 42789 stars (claimed 41k)",
-      "confidence_score": 7,
-      "install": "already present locally at a local trial folder — decide whether to formalise or delete"
-    },
-    {
       "name": "clean-user-facing-text",
       "what": "Unicode hygiene + best-effort statistical rewrite; refuses undisclosed authorship evasion by design",
       "repo": "guillaumemeyer/watermarks-remover",
@@ -96,17 +56,6 @@
       "confidence_score": 7,
       "installed": "2026-08-27",
       "install": "python3 install_skill.py --skill clean-user-facing-text --target claude-code"
-    },
-    {
-      "name": "heyform",
-      "what": "Self-hosted open-source form builder — consent-capturing inbound lead capture",
-      "repo": "heyform/heyform",
-      "source_url": "https://www.tiktok.com/@ty.prompts.ai/video/7665935477244972302",
-      "stars": 8951,
-      "verified": "yes — GitHub API: 8951 stars, AGPL-3.0, only 9 open issues",
-      "confidence_score": 7,
-      "note": "AGPL-3.0: exposing a MODIFIED version as a client-facing service triggers the network copyleft clause",
-      "install": "self-hosted deployment (Docker) — not a Claude skill"
     },
     {
       "name": "marketingskills",
@@ -132,38 +81,6 @@
       "installed": "2026-09-16"
     },
     {
-      "name": "google-analytics-mcp",
-      "what": "Google's own MCP server for GA4 — reports, realtime data and account/property info via the Admin and Data APIs; stdio locally or multi-tenant HTTP with OAuth",
-      "repo": "googleanalytics/google-analytics-mcp",
-      "source_url": "https://www.instagram.com/p/DgvJia0CJHx/",
-      "stars": 4002,
-      "verified": "partially — GitHub search API 2026-12-18: 4,002 stars, 822 forks, Apache-2.0, created 2025-07-16, pushed 2026-12-14, 8 open issues, under Google's own `googleanalytics` org. Repo CONTENTS were NOT read: this session's GitHub access is scoped to lukewhelan89/claude-skills and repos/{owner}/{repo} returns 403, so the tool surface is taken from the repo description only.",
-      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
-      "confidence_score": 7,
-      "note": "MCP server, not a ~/.claude/skills directory. Connect READ-ONLY against one internal property first, never a client one. Not recommended for install until scanned.",
-      "install": "not yet — scan first; then see https://github.com/googleanalytics/google-analytics-mcp"
-    },
-    {
-      "name": "presenton",
-      "what": "Prompt-to-deck generation, exports straight to PowerPoint",
-      "repo": "presenton/presenton",
-      "source_url": "https://www.instagram.com/p/Db_NfRmDFXd/",
-      "stars": 9683,
-      "verified": "yes — GitHub API: 9683 stars",
-      "confidence_score": 6,
-      "install": "see https://github.com/presenton/presenton (app, not a Claude skill)"
-    },
-    {
-      "name": "harper",
-      "what": "Offline grammar checker by Automattic; fits the reword-don't-rewrite rule",
-      "repo": "Automattic/harper",
-      "source_url": "https://www.instagram.com/p/Db_NfRmDFXd/",
-      "stars": 14577,
-      "verified": "yes — GitHub API: 14577 stars",
-      "confidence_score": 6,
-      "install": "see https://github.com/Automattic/harper"
-    },
-    {
       "name": "remove-ai-marks",
       "what": "Broader provenance stripping: invisible Unicode, statistical rewrite, C2PA/EXIF/XMP on images and documents",
       "repo": "guillaumemeyer/watermarks-remover",
@@ -173,50 +90,6 @@
       "confidence_score": 6,
       "installed": "2026-08-27",
       "install": "python3 install_skill.py --skill remove-ai-marks --target claude-code"
-    },
-    {
-      "name": "libredesk",
-      "what": "Self-hosted support desk, email + live chat, single Go binary",
-      "repo": "abhinavxd/libredesk",
-      "source_url": "https://www.tiktok.com/@ty.prompts.ai/video/7665935477244972302",
-      "stars": 2822,
-      "verified": "yes — GitHub API: 2822 stars, AGPL-3.0, pushed 2026-08-27",
-      "confidence_score": 6,
-      "note": "AGPL-3.0; young project (79 open issues) — fine internally, don't put client SLAs on it yet",
-      "install": "self-hosted deployment — not a Claude skill"
-    },
-    {
-      "name": "maxun",
-      "what": "No-code web scraping/extraction — for competitor and campaign research, not contact harvesting",
-      "repo": "getmaxun/maxun",
-      "source_url": "https://www.tiktok.com/@ty.prompts.ai/video/7665935477244972302",
-      "stars": 17302,
-      "verified": "yes — GitHub API: 17302 stars, AGPL-3.0, pushed 2026-08-26",
-      "confidence_score": 6,
-      "note": "AGPL-3.0. Legitimacy depends entirely on target: public research fine, contact harvesting is Spam Act exposure",
-      "install": "self-hosted deployment — not a Claude skill"
-    },
-    {
-      "name": "pyvideotrans",
-      "what": "Transcribes, translates and AI-dubs a finished video into another language — multi-language repurposing for content",
-      "repo": "jianchang512/pyvideotrans",
-      "source_url": "https://www.tiktok.com/@ty.prompts.ai/video/7671695716271557902",
-      "stars": 18930,
-      "verified": "yes — GitHub API: 18930 stars, GPL-3.0, pushed 2026-09-07 (active)",
-      "confidence_score": 6,
-      "note": "Fills a real gap — video-use (already installed) transcribes/edits but doesn't translate or dub. Standalone tool, not a Claude Code skill.",
-      "install": "see https://github.com/jianchang512/pyvideotrans (Python app, not a ~/.claude/skills drop-in)"
-    },
-    {
-      "name": "video2x",
-      "what": "ML-based video super-resolution and frame interpolation — fixes low-res/choppy footage",
-      "repo": "k4yt3x/video2x",
-      "source_url": "https://www.tiktok.com/@ty.prompts.ai/video/7671695716271557902",
-      "stars": 21527,
-      "verified": "yes — GitHub API: 21527 stars, AGPL-3.0, pushed 2026-03-07 (active)",
-      "confidence_score": 6,
-      "note": "Fills a gap video-use doesn't cover (no upscaling/interpolation). AGPL-3.0 — fine for internal use, flag if ever redistributed as a modified service.",
-      "install": "see https://github.com/k4yt3x/video2x (CLI/GUI app, not a ~/.claude/skills drop-in)"
     },
     {
       "name": "typesafe-ai",
@@ -254,72 +127,16 @@
       "installed": "2026-10-05"
     },
     {
-      "name": "mcp-gsc",
-      "what": "Google Search Console MCP server aimed at SEO work — search performance, queries and URL inspection inside Claude",
-      "repo": "AminForou/mcp-gsc",
-      "source_url": "https://www.instagram.com/p/DgvJia0CJHx/",
-      "stars": 2431,
-      "verified": "partially — GitHub search API 2026-12-18: 2,431 stars, 314 forks, MIT, created 2025-03-14, pushed 2026-12-09, 10 open issues. Third-party, NOT first-party Google (unlike the other two added this run); the source slide misspells the owner as 'AminForoou'. Repo contents not read (403, scoped session).",
-      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
-      "confidence_score": 6,
-      "note": "MCP server, not a ~/.claude/skills directory. Third-party code holding a Search Console OAuth grant — scan before it sees any property. Lowest priority of the three.",
-      "install": "not yet — scan first; then see https://github.com/AminForou/mcp-gsc"
-    },
-    {
-      "name": "here.now",
-      "what": "Zero-config static web hosting for AI agents — agent publishes a file/site via HTTP API and gets a live URL in seconds; used in source post to host a timestamped-comment video review page for a Claude Code editing loop",
-      "repo": null,
-      "source_url": "https://www.tiktok.com/@mr.paidsocial/video/7674101926191058190",
-      "stars": null,
-      "verified": "partially — product is real (WebFetch of here.now + docs, GitHub org heredotnow/skill) and served on Cloudflare, but the post's central claim 'made by Vercel' is false — no source ties it to Vercel. Not a GitHub-star-trackable repo; distributed as a hosted API + GitHub skill contract.",
-      "confidence_score": 5,
-      "note": "Flagged, not a firm recommendation — real and potentially useful as an upgrade to the video-use skill's chat-based review loop, but recommending it on the strength of the false Vercel claim would be the wrong reason. See review-2026-09-01.md.",
-      "install": "see https://github.com/heredotnow/skill — hosted API/service, not a ~/.claude/skills drop-in"
-    },
-    {
-      "name": "ponytail",
-      "what": "Plugin that forces a YAGNI/stdlib/native/dependency/one-line ladder before writing code, plus a `ponytail:` comment convention for flagging deliberate corner-cuts with their upgrade path",
-      "repo": "DietrichGebert/ponytail",
-      "source_url": "https://www.tiktok.com/@ty.prompts.ai/video/7679178922008857870",
-      "stars": 116348,
-      "verified": "yes — GitHub API: 116348 stars (claimed 115k), MIT, created 2026-06-12, pushed 2026-08-07; AGENTS.md and README benchmark numbers (-54% LOC/-22% tokens/-20% cost/-27% time, walked-back 80-94% claim incl. issue #126) match caption exactly",
-      "confidence_score": 5,
-      "note": "Overlaps heavily with rules already in ~/.claude/CLAUDE.md (YAGNI, no premature abstraction). Only net-new piece is the ponytail: comment convention for flagged corner-cuts. Borderline, not a firm recommendation — see review-2026-08-30.md",
-      "install": "/plugin marketplace add https://github.com/DietrichGebert/ponytail && /plugin install ponytail@ponytail"
-    },
-    {
-      "name": "voicebox",
-      "what": "Local open-source voice studio: voice cloning from a few seconds of audio, TTS in 23 languages, dictation",
-      "repo": "jamiepine/voicebox",
-      "source_url": "https://www.instagram.com/p/Dc25mm-Mwy2/",
-      "stars": 56011,
-      "verified": "yes — GitHub API 2026-09-30: 56,011 stars, MIT, pushed 2026-08-09. App, not a skill; not scanned",
-      "confidence_score": 5,
-      "install": "see https://github.com/jamiepine/voicebox (desktop app, not a Claude skill)",
-      "note": "Possible local replacement for ElevenLabs in video-use. Own or consented voices only."
-    },
-    {
       "name": "youtube-agent",
       "what": "11 YouTube skills (/yt-script, /yt-package, /yt-edit, /yt-retention, /yt-viral, /yt-shorts, /yt-seo, /yt-chapters, /yt-comment, /yt-plan, /yt-audit) plus 6 stdlib Python linters. Drafts only, never publishes",
       "repo": "Jakeschincariol/youtube-agent-skill",
       "source_url": "https://www.instagram.com/p/DeT7W1WvEVO/",
-      "stars": 1008,
-      "verified": "partially — GitHub API 2026-10-11: 1,008 stars, MIT, created 2026-09-16, ONE commit and no pushes since. README matches the reel's 11 skills / 21 hook formulas / virality skill but contradicts its 'runs your channel / edits the video / handles comments' claims (it drafts and you upload). SkillSpector --no-llm 10/100 LOW, SAFE; 6 MEDIUM 'Rogue Agent' hits are all on the word 'write' in SKILL.md headings (false positives). The Python tools import stdlib only and make no network calls.",
+      "stars": 10571,
+      "verified": "yes — GitHub API 2026-12-19: 10,571 stars, MIT, one commit, last push 2026-09-16. SkillSpector 2026-12-19 --no-llm 10/100 LOW SAFE. Approved by Luke 2026-12-19.",
       "confidence_score": 5,
-      "install": "/plugin marketplace add Jakeschincariol/youtube-agent-skill && /plugin install youtube-agent",
-      "note": "This installs as a plugin, not a ~/.claude/skills directory. Only worth it if you or a client actually run YouTube. It's a single-commit repo, so re-check it before installing."
-    },
-    {
-      "name": "google-ads-mcp",
-      "what": "Google's own MCP server for Google Ads — campaign and performance data in Claude without manual exports",
-      "repo": "googleads/google-ads-mcp",
-      "source_url": "https://www.instagram.com/p/DgvJia0CJHx/",
-      "stars": 1319,
-      "verified": "partially — GitHub search API 2026-12-18: 1,319 stars, 416 forks, Apache-2.0, created 2025-10-03, pushed 2026-12-16, 14 open issues, under Google's own `googleads` org (no repo description set). Repo contents not read (403, scoped session), so whether it exposes write operations is UNCHECKED.",
-      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
-      "confidence_score": 5,
-      "note": "MCP server, not a ~/.claude/skills directory. Deliberately ranked below the analytics server: this one connects to live ad accounts and its write surface has not been checked. Leave it until the analytics server has run clean read-only for a month. Supersedes AgriciDaniel/claude-ads, rejected 2026-10-21 on its security scan.",
-      "install": "not yet — scan first; then see https://github.com/googleads/google-ads-mcp"
+      "install": "claude plugin marketplace add Jakeschincariol/youtube-agent-skill && claude plugin install youtube-agent@youtube-agent-skill",
+      "note": "This installs as a plugin, not a ~/.claude/skills directory. Only worth it if you or a client actually run YouTube. It's a single-commit repo, so re-check it before installing.",
+      "installed": "2026-12-19"
     },
     {
       "name": "i-have-adhd",
