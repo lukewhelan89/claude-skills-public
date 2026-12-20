@@ -3,10 +3,20 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-296 posts.
+306 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-21](reviews/2026-12-21.md) | TikTok | [@your.aimentor](https://www.tiktok.com/@your.aimentor/video/7721049967804091679) | Rejected |  |
+| [2026-12-21](reviews/2026-12-21.md) | TikTok | [@your.aimentor](https://www.tiktok.com/@your.aimentor/video/7718826843071155487) | Worth knowing |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [@cauhi](https://www.instagram.com/p/DhKsBgVo0gl) | Adopt |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [post](https://www.instagram.com/p/DhJFoKoqr4z) | Worth knowing |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [@chase.h.ai](https://www.instagram.com/p/DhJ9XXYEYly) | Adopt |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [@skilltreeos](https://www.instagram.com/p/DhIjEw2CcfV) | Worth knowing |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [@morensaraev](https://www.instagram.com/p/DhIRYTRolXX) | Rejected |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [@zurihassan.ai](https://www.instagram.com/p/DhIKbLXEfcr) | Already covered |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [@liamjohnston.ai](https://www.instagram.com/p/DhF7IOrhEKO) | Already covered |  |
+| [2026-12-21](reviews/2026-12-21.md) | Instagram | [@justinmendez.ai](https://www.instagram.com/p/Dg7-6U7oIGa) | Adopt |  |
 | [2026-12-20](reviews/2026-12-20.md) | Instagram | [@sneakylarper](https://www.instagram.com/p/DhGgPPeJaXx) | Worth knowing |  |
 | [2026-12-20](reviews/2026-12-20.md) | Instagram | [@realrileybrown](https://www.instagram.com/p/DhEqFo3BaZI) | Adopt |  |
 | [2026-12-20](reviews/2026-12-20.md) | Instagram | [@duncanrogoff](https://www.instagram.com/p/DhDCXr0D6vR) | Already covered |  |

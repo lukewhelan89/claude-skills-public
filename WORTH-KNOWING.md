@@ -8,6 +8,33 @@ Grouped by who it's most relevant to; an entry can appear more than once.
 
 ## Social
 
+### 2. A 55-agent map of a faceless channel — a structure, not a tool
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What it actually is.** @skilltreeos, https://www.instagram.com/p/DhIjEw2CcfV/.
+One page showing a single channel as seven departments — Topics (8 agents),
+Writing (9), Narration (7), Footage (10), Packaging (6), Release (7), Audience
+(8) — over one shared knowledge base holding channel voice, style guide, fact
+sources and past winners. The frames add three things the caption does not: each
+card is backed by a **named markdown workflow file** (`outlier-finder.md`,
+`watch-time-reader.md`, `topic-shortlist.md` are legible), there is a running
+**agent log** with per-task states including "waiting for you", and the "Waits
+for you" panel says uploads and sponsor deals need an explicit yes.
+**Verified:** there is **nothing to verify** — no repo, no product link, no
+pricing. It is a lead magnet gated behind a comment. The counters on screen
+(24 ideas found, 5 scripts, 312 clips matched, 148 comments answered) are
+labelled *illustrative numbers* on the slide itself, so they are not even
+presented as real.
+**Takeaway.** The diagram is better than its evidence, and its one genuinely
+good idea is already the pattern here: a shared knowledge layer under
+single-purpose agents, each with its instructions written down in a file rather
+than in a prompt. That is what the vendored skills plus the global rules already
+are. Nothing to do. It is useful as a picture to show someone who asks what an
+agent setup looks like, and as a reminder that "one job per agent, one written
+workflow per job" is the part worth copying from any of these maps — not the
+agent count, which is the part being sold.
+**Relevant to:** social, video, leadership.
+---
+
 ### Meta's Muse Video 2 is real; the $1.30 and the reference-matching are not what they look like
 _From the [2026-12-18](reviews/2026-12-18.md) review._
 **Source:** @sanji.chien, https://www.instagram.com/p/DhBxpXURBL5/
@@ -259,6 +286,92 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** social, leadership.
 
 ## Video
+
+### 1. Two different arguments for deleting your scaffolding landed on the same day
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What they actually are.** @agentic.james,
+https://www.instagram.com/p/DhJFoKoqr4z/, says he deleted his entire AI video
+editing skill pack — naming the editor plugin, Remotion and his templates — fed
+one short-form video to a new frontier model with a one-sentence prompt ("edit
+this video to extremely high quality"), and got his best output ever on the first
+try. His general rule, stated flatly: *when a frontier model comes out, delete
+your instructions, delete your skills, just use the raw model.* He attributes it
+to the model being post-trained for video and able to sample individual frames
+between two timestamps, plus native audio tokens.
+Independently, a repo in this run's other listicle makes the same argument in a
+serious register: `microsoft/FreeHand`, whose own description is "the bitter
+lesson, applied to agent harnesses: preset workflows help weaker models but hold
+frontier ones back". It keeps one bash tool and a ~200-word prompt.
+**Verified:** the reel, **not at all** — and the frame sheet is why that is a
+finding rather than a gap. Twenty frames of a man talking outdoors with a
+"DELETE YOUR VIDEO EDITING SKILLS" sticker on every one. No before, no after, no
+output, no settings. The claim rests entirely on his say-so. The frame-sampling
+and audio-token capabilities he describes belong to a non-Anthropic model and
+were not verified from here.
+The repo **is** real: `microsoft/FreeHand`, **13,853 stars**, 1,152 forks, 561
+open issues, MIT, created 2026-11-17, pushed 2026-12-20 (GitHub search API,
+2026-12-21) — note the listicle's on-screen card said 10,230, which was already
+stale. The on-screen claim that it beat other coding agents "at 45% lower cost
+in Microsoft's paper" is **unverified**: the paper was not opened from this run.
+**Takeaway.** The honest position is that this is a real debate with one serious
+artefact and one unsupported reel, and that neither is a reason to delete
+anything here. The standing rule in the global config already answers it: do not
+accept a deletion on "newer models don't need it" grounds, because every rule in
+there exists because something broke once. Worth adding: the editing style
+sheets were not written to help a weak model edit — they were written because
+nothing recorded the approved look, and a better model does not know a client's
+typeface. A frontier model with no style sheet produces a competent edit in the
+wrong brand, which is the specific failure the style-sheet work was for.
+Revisit added for the FreeHand paper, since that is the version of the argument
+worth taking seriously.
+**Relevant to:** video, leadership.
+---
+
+### 2. A 55-agent map of a faceless channel — a structure, not a tool
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What it actually is.** @skilltreeos, https://www.instagram.com/p/DhIjEw2CcfV/.
+One page showing a single channel as seven departments — Topics (8 agents),
+Writing (9), Narration (7), Footage (10), Packaging (6), Release (7), Audience
+(8) — over one shared knowledge base holding channel voice, style guide, fact
+sources and past winners. The frames add three things the caption does not: each
+card is backed by a **named markdown workflow file** (`outlier-finder.md`,
+`watch-time-reader.md`, `topic-shortlist.md` are legible), there is a running
+**agent log** with per-task states including "waiting for you", and the "Waits
+for you" panel says uploads and sponsor deals need an explicit yes.
+**Verified:** there is **nothing to verify** — no repo, no product link, no
+pricing. It is a lead magnet gated behind a comment. The counters on screen
+(24 ideas found, 5 scripts, 312 clips matched, 148 comments answered) are
+labelled *illustrative numbers* on the slide itself, so they are not even
+presented as real.
+**Takeaway.** The diagram is better than its evidence, and its one genuinely
+good idea is already the pattern here: a shared knowledge layer under
+single-purpose agents, each with its instructions written down in a file rather
+than in a prompt. That is what the vendored skills plus the global rules already
+are. Nothing to do. It is useful as a picture to show someone who asks what an
+agent setup looks like, and as a reminder that "one job per agent, one written
+workflow per job" is the part worth copying from any of these maps — not the
+agent count, which is the part being sold.
+**Relevant to:** social, video, leadership.
+---
+
+### 3. A 3D modelling engine built for agents is growing very fast
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What it actually is.** `wrong-nebula/sculta`, from
+https://www.tiktok.com/@your.aimentor/video/7718826843071155487 — a pure-Rust
+B-rep 3D modelling engine pitched as an independent alternative to headless
+Blender, driven by an agent writing a short script and getting back a model plus
+a preview image. Exports GLB, STL and STEP; runs as a CLI or an MCP server.
+**Verified:** **34,024 stars**, 2,596 forks, GPL-3.0, created **2026-12-02**,
+pushed 2026-12-14 (GitHub search API, 2026-12-21). The post's on-screen card said
+18,079 — the real count has roughly doubled in the ten days since. Three weeks
+old.
+**Takeaway.** Not the stack and no current use: nobody here is producing 3D
+assets. Worth knowing for one reason only — "agent writes a few lines, gets a
+real asset back" is the pattern that would matter if 3D product renders ever
+became a request, and GPL-3.0 plus three weeks of age is a reason to wait
+regardless. No action.
+**Relevant to:** design, video.
+---
 
 ### Meta's Muse Video 2 is real; the $1.30 and the reference-matching are not what they look like
 _From the [2026-12-18](reviews/2026-12-18.md) review._
@@ -552,6 +665,25 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Design
 
+### 3. A 3D modelling engine built for agents is growing very fast
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What it actually is.** `wrong-nebula/sculta`, from
+https://www.tiktok.com/@your.aimentor/video/7718826843071155487 — a pure-Rust
+B-rep 3D modelling engine pitched as an independent alternative to headless
+Blender, driven by an agent writing a short script and getting back a model plus
+a preview image. Exports GLB, STL and STEP; runs as a CLI or an MCP server.
+**Verified:** **34,024 stars**, 2,596 forks, GPL-3.0, created **2026-12-02**,
+pushed 2026-12-14 (GitHub search API, 2026-12-21). The post's on-screen card said
+18,079 — the real count has roughly doubled in the ten days since. Three weeks
+old.
+**Takeaway.** Not the stack and no current use: nobody here is producing 3D
+assets. Worth knowing for one reason only — "agent writes a few lines, gets a
+real asset back" is the pattern that would matter if 3D product renders ever
+became a request, and GPL-3.0 plus three weeks of age is a reason to wait
+regardless. No action.
+**Relevant to:** design, video.
+---
+
 ### Gemini 4 Neon is real, but "beats Opus 5.5" is anecdote
 _From the [2026-12-07](reviews/2026-12-07.md) review._
 **Source:** @chatgptricks, https://www.instagram.com/p/Dgm2TRrm3C-/
@@ -728,6 +860,90 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### 1. Two different arguments for deleting your scaffolding landed on the same day
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What they actually are.** @agentic.james,
+https://www.instagram.com/p/DhJFoKoqr4z/, says he deleted his entire AI video
+editing skill pack — naming the editor plugin, Remotion and his templates — fed
+one short-form video to a new frontier model with a one-sentence prompt ("edit
+this video to extremely high quality"), and got his best output ever on the first
+try. His general rule, stated flatly: *when a frontier model comes out, delete
+your instructions, delete your skills, just use the raw model.* He attributes it
+to the model being post-trained for video and able to sample individual frames
+between two timestamps, plus native audio tokens.
+Independently, a repo in this run's other listicle makes the same argument in a
+serious register: `microsoft/FreeHand`, whose own description is "the bitter
+lesson, applied to agent harnesses: preset workflows help weaker models but hold
+frontier ones back". It keeps one bash tool and a ~200-word prompt.
+**Verified:** the reel, **not at all** — and the frame sheet is why that is a
+finding rather than a gap. Twenty frames of a man talking outdoors with a
+"DELETE YOUR VIDEO EDITING SKILLS" sticker on every one. No before, no after, no
+output, no settings. The claim rests entirely on his say-so. The frame-sampling
+and audio-token capabilities he describes belong to a non-Anthropic model and
+were not verified from here.
+The repo **is** real: `microsoft/FreeHand`, **13,853 stars**, 1,152 forks, 561
+open issues, MIT, created 2026-11-17, pushed 2026-12-20 (GitHub search API,
+2026-12-21) — note the listicle's on-screen card said 10,230, which was already
+stale. The on-screen claim that it beat other coding agents "at 45% lower cost
+in Microsoft's paper" is **unverified**: the paper was not opened from this run.
+**Takeaway.** The honest position is that this is a real debate with one serious
+artefact and one unsupported reel, and that neither is a reason to delete
+anything here. The standing rule in the global config already answers it: do not
+accept a deletion on "newer models don't need it" grounds, because every rule in
+there exists because something broke once. Worth adding: the editing style
+sheets were not written to help a weak model edit — they were written because
+nothing recorded the approved look, and a better model does not know a client's
+typeface. A frontier model with no style sheet produces a competent edit in the
+wrong brand, which is the specific failure the style-sheet work was for.
+Revisit added for the FreeHand paper, since that is the version of the argument
+worth taking seriously.
+**Relevant to:** video, leadership.
+---
+
+### 2. A 55-agent map of a faceless channel — a structure, not a tool
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What it actually is.** @skilltreeos, https://www.instagram.com/p/DhIjEw2CcfV/.
+One page showing a single channel as seven departments — Topics (8 agents),
+Writing (9), Narration (7), Footage (10), Packaging (6), Release (7), Audience
+(8) — over one shared knowledge base holding channel voice, style guide, fact
+sources and past winners. The frames add three things the caption does not: each
+card is backed by a **named markdown workflow file** (`outlier-finder.md`,
+`watch-time-reader.md`, `topic-shortlist.md` are legible), there is a running
+**agent log** with per-task states including "waiting for you", and the "Waits
+for you" panel says uploads and sponsor deals need an explicit yes.
+**Verified:** there is **nothing to verify** — no repo, no product link, no
+pricing. It is a lead magnet gated behind a comment. The counters on screen
+(24 ideas found, 5 scripts, 312 clips matched, 148 comments answered) are
+labelled *illustrative numbers* on the slide itself, so they are not even
+presented as real.
+**Takeaway.** The diagram is better than its evidence, and its one genuinely
+good idea is already the pattern here: a shared knowledge layer under
+single-purpose agents, each with its instructions written down in a file rather
+than in a prompt. That is what the vendored skills plus the global rules already
+are. Nothing to do. It is useful as a picture to show someone who asks what an
+agent setup looks like, and as a reminder that "one job per agent, one written
+workflow per job" is the part worth copying from any of these maps — not the
+agent count, which is the part being sold.
+**Relevant to:** social, video, leadership.
+---
+
+### 4. Agent memory keeps trending, and it is already installed here
+_From the [2026-12-21](reviews/2026-12-21.md) review._
+**What it actually is.** `hindsightai/hindsight`, from the same listicle — tell
+an agent your stack once, it saves what it learns and hands the relevant parts
+back next session; works with several coding agents, free to self-host.
+**Verified:** **75,368 stars**, 9,275 forks, MIT, created 2025-10-30, pushed
+2026-12-19 (GitHub search API, 2026-12-21). The on-screen card said 70,341. It is
+genuinely one of the largest repos in this space.
+**Takeaway.** A long-term memory plugin is already installed and enabled on the
+machine that matters, so the capability exists. Filed here rather than under
+"already covered" because the size is the point: when the same category shows up
+in three listicles a month, it is worth being able to say *we have this, it is
+called something else, and here is what it does* instead of re-assessing it each
+time. No action unless the installed one starts failing.
+**Relevant to:** leadership.
+---
 
 ### Magnitude — a local inference engine that spills a model across GPU, RAM and SSD
 _From the [2026-12-20](reviews/2026-12-20.md) review._

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "skills": [
     {
       "name": "video-use",
@@ -125,6 +125,19 @@
       "stars": 43309,
       "confidence_score": 6,
       "installed": "2026-10-05"
+    },
+    {
+      "name": "shannon",
+      "what": "Autonomous AI pen tester for web apps and APIs: reads source, maps attack paths, then executes real exploits to prove the vulnerability before reporting it.",
+      "repo": "KeygraphHQ/shannon",
+      "source_url": "https://www.instagram.com/p/Dg7-6U7oIGa/",
+      "stars": 54965,
+      "verified": "yes — GitHub search API 2026-12-21: 54,965 stars, AGPL-3.0, created 2025-09-27, pushed 2026-12-18, not archived. Vendor's own on-screen benchmark is weaker than the post claims: Shannon+Opus 23 true positives / 1 false positive at $115, against a commercial scanner's 32 / 0 at $4,000, and the vendor footnotes that its own figures are inference cost while the commercial ones are scan price.",
+      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
+      "confidence_score": 6,
+      "check": "command -v npx >/dev/null && npx --no-install @keygraph/shannon --version >/dev/null 2>&1",
+      "install": "npx @keygraph/shannon@latest",
+      "note": "DO NOT RUN before the scan. Executes real exploits: authorised targets only, never a client system, never production. Intended first use is a disposable copy of one internal tool. AGPL-3.0 — fine to run as a tool, a question the moment anything links it. Published work exists on prompt-injecting AI pen testers (lodetomasi/shannon-phd), so treat output as leads to confirm."
     },
     {
       "name": "youtube-agent",
