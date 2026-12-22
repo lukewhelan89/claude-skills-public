@@ -3,10 +3,16 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-306 posts.
+312 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-23](reviews/2026-12-23.md) | Instagram | [@justinmendez.ai](https://www.instagram.com/p/DhQlB5uoT57) | Adopt |  |
+| [2026-12-23](reviews/2026-12-23.md) | Instagram | [@jabirbuilds](https://www.instagram.com/p/DhPJH4QBMlL) | Adopt |  |
+| [2026-12-23](reviews/2026-12-23.md) | Instagram | [@samdespomarketing](https://www.instagram.com/p/DhL2BLPSsAN) | Rejected |  |
+| [2026-12-23](reviews/2026-12-23.md) | Instagram | [@prinon.turio](https://www.instagram.com/p/DhKksLqhnZt) | Rejected |  |
+| [2026-12-23](reviews/2026-12-23.md) | Instagram | [@amirdecodes](https://www.instagram.com/p/DhE7bbmt9K8) | Adopt |  |
+| [2026-12-23](reviews/2026-12-23.md) | Instagram | [@pulkit.thapar](https://www.instagram.com/p/Dg53rCuCpXg) | Adopt |  |
 | [2026-12-21](reviews/2026-12-21.md) | TikTok | [@your.aimentor](https://www.tiktok.com/@your.aimentor/video/7721049967804091679) | Rejected |  |
 | [2026-12-21](reviews/2026-12-21.md) | TikTok | [@your.aimentor](https://www.tiktok.com/@your.aimentor/video/7718826843071155487) | Worth knowing |  |
 | [2026-12-21](reviews/2026-12-21.md) | Instagram | [@cauhi](https://www.instagram.com/p/DhKsBgVo0gl) | Adopt |  |
