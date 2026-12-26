@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-27",
   "skills": [
     {
       "name": "video-use",
@@ -150,6 +150,18 @@
       "install": "claude plugin marketplace add Jakeschincariol/youtube-agent-skill && claude plugin install youtube-agent@youtube-agent-skill",
       "note": "This installs as a plugin, not a ~/.claude/skills directory. Only worth it if you or a client actually run YouTube. It's a single-commit repo, so re-check it before installing.",
       "installed": "2026-12-19"
+    },
+    {
+      "name": "the-algorithm",
+      "what": "One Claude Code skill that runs Musk's five-step Algorithm (question, delete, simplify, accelerate, automate last) over a business's weekly jobs and outputs an Automation Map: what to stop, what to keep by hand, what earns an agent.",
+      "repo": "JensHeitmann/the-algorithm",
+      "source_url": "https://www.instagram.com/p/DhRWGwYRAhE/",
+      "stars": 21,
+      "verified": "yes — GitHub search API 2026-12-27: 21 stars, 0 forks, 0 open issues, MIT, created 2026-12-09, last pushed 2026-12-09 (one author, one push). README, install.sh, AGENTS.md, docs/how-it-works.md and the 18 KB skills/the-algorithm/SKILL.md read in full from raw.githubusercontent.com: markdown only, no scripts, no hooks, no settings edits; installer does a shallow git clone, no sudo, and skips same-named skill folders it did not create unless --force. Source book verified: Jon McNeill, 'The Algorithm', Portfolio, 24 March 2026.",
+      "scan": "pending — cloud run, needs skillspector on Luke's Mac",
+      "confidence_score": 5,
+      "install": "curl -fsSL https://raw.githubusercontent.com/JensHeitmann/the-algorithm/main/install.sh | bash",
+      "note": "NOT recommended until scanned. Confidence 5 is the age and the single author, not the content — the method comes from a published book, so the star count measures the packaging. Prefer a reviewed clone over the piped installer. See ADOPT.md item 31; revisit 2027-01-27 for a second push."
     },
     {
       "name": "i-have-adhd",

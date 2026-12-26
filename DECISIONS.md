@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2026-12-21. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2026-12-27. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
@@ -27,6 +27,7 @@ Confidence is out of 10.
 | Skill | Confidence | What | Notes |
 |---|---|---|---|
 | **shannon** | 6 | Autonomous AI pen tester for web apps and APIs: reads source, maps attack paths, then executes real exploits to prove the vulnerability before reporting it. | DO NOT RUN before the scan. Executes real exploits: authorised targets only, never a client system, never production. Intended first use is a disposable copy of one internal tool. AGPL-3.0 — fine to run as a tool, a question the moment anything links it. Published work exists on prompt-injecting AI pen testers (lodetomasi/shannon-phd), so treat output as leads to confirm. |
+| **the-algorithm** | 5 | One Claude Code skill that runs Musk's five-step Algorithm (question, delete, simplify, accelerate, automate last) over a business's weekly jobs and outputs an Automation Map: what to stop, what to keep by hand, what earns an agent. | NOT recommended until scanned. Confidence 5 is the age and the single author, not the content — the method comes from a published book, so the star count measures the packaging. Prefer a reviewed clone over the piped installer. See ADOPT.md item 31; revisit 2027-01-27 for a second push. |
 
 ## Rejected
 

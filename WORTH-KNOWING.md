@@ -861,6 +861,43 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Leadership
 
+### A Mac mini answering with the internet unplugged, and the one part of it that is not a local-model post
+_From the [2026-12-27](reviews/2026-12-27.md) review._
+| | |
+|---|---|
+| Post | https://www.instagram.com/p/DhYVhwDgpax/ (@samoj97) |
+| Claim | "A whole AI can now live inside one Mac mini. Unplug the internet and it keeps on answering... 16 gigs is enough for Gemma 4; 32 gigs is enough for Qwen 4... install an app called Bionic from LM Studio... put Bionic on your iPhone and sign in to the same account on both... a Mac mini uses about four watts." |
+| Verdict | **Worth knowing** — genre rule 3. The escape hatch has not fired. |
+Genre rule 3 settles the body of this post in one line: local-model explainers
+have produced zero actions across six prior sightings, nothing here runs a local
+model, and the only thing that would change the maths is a client contract or a
+data-handling rule saying content must not leave the machine. No such
+requirement exists. The sizing advice, the download sizes and the wattage claim
+are therefore not re-verified and are not repeated as fact.
+Three corrections are worth recording anyway, because the names are mangled in
+the audio and the frame sheet settles them:
+- **"Bionic" is real and is LM Studio's own app** — the frames show the name and
+  the `lmstudio.ai` link. The iPhone and iPad version shipped **2026-12-22**,
+  three days before this reel. It is an agentic app, not just a chat client.
+- The models are **Gemma 4 12B** and **Qwen 4 35B**, legible on the slides and
+  rendered "Gemma4"/"Quen4" in the transcript. Qwen4-35B-A3B was already
+  verified in this queue on 2026-12-23 (35B MoE, 3B active, Apache 2.0), which
+  makes the post's otherwise odd "36 GB file, only about 22 GB in memory"
+  internally consistent rather than wrong.
+- **The phone link is Tailscale.** LM Studio's remote transport, LM Link, is
+  built with Tailscale, is end-to-end encrypted and needs no open ports; the
+  free tier links up to five devices.
+**That last point is the only part of this post rule 3 does not cover**, and it
+is deliberately *not* being opened as a new Adopt item. Items 25, 27 and 28 are
+all about reaching and using a headless Mac from elsewhere, and this is a third
+vendor solving the same transport problem — but Bionic hosts **its own** agent,
+not Claude Code, so it is not a substitute for anything in those items. What it
+is: independent confirmation that the Tailscale layer item 25 is waiting on is
+now table stakes rather than a power-user move, which is an argument for
+actioning item 25 and nothing more.
+**Relevant to:** leadership.
+---
+
 ### 1. Two different arguments for deleting your scaffolding landed on the same day
 _From the [2026-12-21](reviews/2026-12-21.md) review._
 **What they actually are.** @agentic.james,
