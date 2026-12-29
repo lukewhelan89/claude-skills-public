@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2026-12-28. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2026-12-29. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
@@ -35,6 +35,7 @@ Posts whose tool or claim was turned down, with the reason. Full context is in t
 
 | Reviewed | Post | Why rejected |
 |---|---|---|
+| [2026-12-29](reviews/2026-12-29.md) | Claim | Inference-engine "recipes" (launch flags) extract far more speed from the same hardware. On a 7900 XTX with 24 GB VRAM and 32 GB DDR5 he shows a live dashboard reading **166.3 t/s** with a tuned recipe against **49.0 t/s** without — his framing is "up to three times slower". Method: describe your exact workload to a Google chatbot ("the homie Neil... he works at Google"), ask for the most optimised recipe over multiple iterations, and say you want to avoid paging/RAM swap. The prompt itself is behind "follow and comment and I'll send you the prompt" |
 | [2026-12-28](reviews/2026-12-28.md) | Claim | "The team behind HexStrike AI built an MCP server that lets AI agents like Claude, GPT and Copilot access 150+ cybersecurity tools for automated security testing" — scan networks and web applications, discover vulnerabilities, automate penetration testing, bug bounty reconnaissance, binary analysis and reverse engineering, cloud security assessment, CTF workflows, plus "12+ specialized AI agents". Repo named in the caption and shown on the frame sheet |
 | [2026-12-28](reviews/2026-12-28.md) | Likes | 3,004 — by a distance the most-engaged post in this batch |
 | [2026-12-23](reviews/2026-12-23.md) | @samdespomarketing, https://www.instagram.com/p/DhL2BLPSsAN/ | **Genre rules 2 and 5.** Frames read as the rules require, and the on-screen cards give names but no owner slugs. Three of the ten are already here (`video-use` installed, `remotion` via two installed skills, `yt-dlp` long since covered). `suggest-sfx` returns **no GitHub result at all**. `gl-transitions/gl-transitions` is a real 2017 shader collection (2,310 stars) — the "125+" is plausible but it is a library, not a Claude plugin. The escape hatch fired on one slug and it failed on its merits — see below. |

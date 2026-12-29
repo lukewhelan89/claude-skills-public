@@ -3,10 +3,12 @@
 Each post saved to the AI folder on Instagram or TikTok, the review that judged it,
 and the verdict. The review file has the claim, how it was checked and why.
 
-318 posts.
+320 posts.
 
 | Reviewed | Platform | Post | Verdict | Re-surfaced |
 |---|---|---|---|---|
+| [2026-12-29](reviews/2026-12-29.md) | Instagram | [@jamothefounder](https://www.instagram.com/p/Dhdo90zoGDU) | Rejected |  |
+| [2026-12-29](reviews/2026-12-29.md) | Instagram | [@nazary.ai](https://www.instagram.com/p/DhdnLmcydsa) | Worth knowing |  |
 | [2026-12-28](reviews/2026-12-28.md) | Instagram | [@socialtypro](https://www.instagram.com/p/Dha8xEnnctv) | Adopt |  |
 | [2026-12-28](reviews/2026-12-28.md) | Instagram | [@rammcodes_](https://www.instagram.com/p/DhD6P1YIwaQ) | Rejected |  |
 | [2026-12-27](reviews/2026-12-27.md) | Instagram | [@samoj97](https://www.instagram.com/p/DhYVhwDgpax) | Worth knowing |  |

@@ -861,6 +861,44 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Leadership
 
+### Five inference engines beating llama.cpp, and the one number the post is honest about
+_From the [2026-12-29](reviews/2026-12-29.md) review._
+| | |
+|---|---|
+| Post | https://www.instagram.com/p/DhdnLmcydsa/ (@nazary.ai) |
+| Claim | `qwen4_fast`, Basalt, vLLM, SGLang and Strata run the same open-weights 35B MoE model up to 13x faster than llama.cpp, each by changing one thing: speculative drafting, 4-bit math into Blackwell tensor cores, paged chat memory, a shared prompt-prefix tree, and a 11.5 GB repack that fits a 12 GB card |
+| Verdict | **Genre rule 3.** True, well-made, and nothing here runs a local model |
+**Verified 2026-12-29, GitHub search API.** The engines are real and are not
+vapour, which is the only check this genre earns: `Niko1221/Strata` **71,062
+stars, 7,978 forks, 2,681 open issues, MIT, created 2026-09-24, pushed
+2026-12-25**; `jesdga95/basalt` **10,829 stars, 1,883 forks, 503 open issues,
+MIT, created 2026-10-06, pushed 2026-12-29**; `chenwainuo/qwen4_fast` **192
+stars, 33 forks, 66 open issues, Apache-2.0, created 2026-12-06, pushed
+2026-12-14**. vLLM and SGLang are long-established and vLLM was verified in full
+on 2026-12-28 (99,709 stars, Apache-2.0, v0.36.0 on 2026-12-25).
+**The throughput figures are NOT verified and are not repeated as fact.** Every
+tok/s number in the post is the creator's own benchmark on his own hardware,
+published to a personal site; no independent run was found and none was
+attempted. They are recorded in the catalogue as the post's claims, not as
+measurements.
+**The reason it is Worth knowing rather than Rejected** is the caveat the post
+volunteers against its own argument: Strata's compact 11.5 GB pack is **not
+lossless — its answers match full precision 89% of the time, so roughly one in
+ten can differ.** A post in this genre that prices its own trade-off, and closes
+on "match the engine to your bottleneck, not a leaderboard", is a better artefact
+than the genre's norm. That is a fact about the engine landscape, not an action.
+**Where it is filed.** The 2027-01-15 `laya` revisit row is the one place this
+could ever matter — it asks what would have to be true before a self-hosted
+model is worth testing here, and the answer is still a written-down reason that
+content must not leave the machine. Yesterday's run logged that vLLM 0.36.0
+removed a technical obstacle (native `/v1/messages`). This adds a second line to
+the same row: *if* that reason ever appears, the choice of engine is a
+bottleneck question — concurrency, VRAM ceiling, or shared prompt prefixes — and
+the compact-pack options buy their speed with accuracy. No requirement, no
+action, no first step, so it is not an Adopt.
+**Relevant to:** leadership.
+---
+
 ### A Mac mini answering with the internet unplugged, and the one part of it that is not a local-model post
 _From the [2026-12-27](reviews/2026-12-27.md) review._
 | | |
