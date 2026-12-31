@@ -861,6 +861,65 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Leadership
 
+### 1. A local model becomes an agent through a harness, and the harness in this post is a 130,000-star one with a first-party Ollama command
+_From the [2027-01-01](reviews/2027-01-01.md) review._
+**Source:** @mar_antaya, https://www.instagram.com/p/DhlWn-vBCL0/
+**Genre rule 3** (local-model explainers — now eight instances, zero yield)
+covers the local-model half of this post: nothing here runs a local model, no
+requirement has appeared that content must not leave the machine, and the
+creator's own result is the best argument against it — a 9-billion-parameter
+Qwen build, about **7.6 GB**, produced a buggy race-strategy dashboard she
+described on camera as "not very usable" and "like the early versions" of a
+frontier model. The rule's escape hatch did not fire.
+**What the rule does not cover, and what the frame sheets gave up.** The
+transcript never names the thing the post is actually about. Both sheets were
+read and the command was recovered from the terminal:
+```
+ollama list
+ollama pull qwen3.5:9b          # ~7.6 GB
+mkdir ~/<project>/local-ai-demo
+cd    ~/<project>/local-ai-demo
+ollama launch pi --model qwen3.5:9b
+```
+**Verified.** `ollama launch pi` is real and documented first-party at
+`docs.ollama.com/integrations/pi`: it installs Pi if it is missing, configures
+Ollama as a provider *including web tools* (`@ollama/pi-web-search`, whose
+install and updates Ollama then manages), and drops you into an interactive
+session. Flags: `--model <name>`, and `--config` to configure without launching.
+The docs describe Pi as a "minimal and extensible coding agent" with four core
+tools — `read`, `write`, `edit`, `bash` — and everything else arriving as
+extensions.
+Pi is `earendil-works/pi`, npm `@earendil-works/pi-coding-agent`. GitHub search
+API, 2027-01-01: **130,907 stars, 17,078 forks, 333 open issues, MIT, created
+2025-08-09, pushed 2026-12-31** — pushed the day it was checked. Its own
+description is "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent
+CLI". The same organisation publishes 25 repositories, and one of them is worth
+naming: **`earendil-works/pi-claude-code`** — "a provider to access a Claude
+code subscription via code-code in pi" — 522 stars, 114 forks, MIT, pushed
+2026-12-22.
+*Not verified:* a third-party article dates built-in Pi support to Ollama 0.17;
+the vendor's own X announcement (seen only as a search snippet) describes Pi as
+"the coding agent that powers OpenClaw". Neither is repeated as fact.
+**Two failures in the reel that are the useful part of it.** The first launch
+failed on an out-of-date Node — Pi arrives through npm, so Node is a real
+prerequisite the post never states. The second failed with the response
+truncated, and the fix was raising Ollama's context length to **32k** and
+starting a fresh session. A 4k-default context is a standing trap for any
+agent harness driven by Ollama, and this review has logged it once before
+(2026-12-21, the rip-gpt post, which contrasted 64k against "Ollama's 4K
+default").
+**Takeaway.** No change to the setup, and nothing installed — Pi is unscanned
+and this run cannot scan. But **Adopt item 4** ("decide whether to standardise
+on one coding harness", open since 2026-10-14) has been sitting without a
+candidate list, and this supplies the biggest one: a 130k-star MIT harness,
+model-agnostic by design, with a one-command path onto Ollama *and* a provider
+that drives it from a Claude Code subscription. Item 4 has been updated with
+these figures rather than a new item being opened. Item 29 (route the mechanical
+half of a task to cheaper models) is the same argument from the other end: Pi
+plus a cheap model is one concrete way to do that without a second subscription.
+**Relevant to:** leadership.
+---
+
 ### Five inference engines beating llama.cpp, and the one number the post is honest about
 _From the [2026-12-29](reviews/2026-12-29.md) review._
 | | |

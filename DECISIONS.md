@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2026-12-29. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2027-01-01. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
@@ -35,6 +35,8 @@ Posts whose tool or claim was turned down, with the reason. Full context is in t
 
 | Reviewed | Post | Why rejected |
 |---|---|---|
+| [2027-01-01](reviews/2027-01-01.md) | @charlieautomates, https://www.instagram.com/p/DhjIA_VGDQ0/ | **Genre rule 5** (comment-gated prompt packs). Both frame sheets were read per the rule, and this time there is **no repository behind the gate at all** — the "35 templates" are imports inside the vendor's own in-product marketplace, so the gate is pure lead capture. Three further reasons below. |
+| [2027-01-01](reviews/2027-01-01.md) | @codrkai, https://www.instagram.com/p/DhTwzissZEG/ | **Genre rule 3** (local-model explainers — eight instances, zero yield). A talking-head opinion piece: no tool, no repository, no command, and both sheets confirm it — the only things on screen are model logos, a "Free Qwen 4 35B" card, Hermes-Agent, and the Unsloth mark. Filed here rather than under Worth knowing because of the safety claim, below. |
 | [2026-12-29](reviews/2026-12-29.md) | Claim | Inference-engine "recipes" (launch flags) extract far more speed from the same hardware. On a 7900 XTX with 24 GB VRAM and 32 GB DDR5 he shows a live dashboard reading **166.3 t/s** with a tuned recipe against **49.0 t/s** without — his framing is "up to three times slower". Method: describe your exact workload to a Google chatbot ("the homie Neil... he works at Google"), ask for the most optimised recipe over multiple iterations, and say you want to avoid paging/RAM swap. The prompt itself is behind "follow and comment and I'll send you the prompt" |
 | [2026-12-28](reviews/2026-12-28.md) | Claim | "The team behind HexStrike AI built an MCP server that lets AI agents like Claude, GPT and Copilot access 150+ cybersecurity tools for automated security testing" — scan networks and web applications, discover vulnerabilities, automate penetration testing, bug bounty reconnaissance, binary analysis and reverse engineering, cloud security assessment, CTF workflows, plus "12+ specialized AI agents". Repo named in the caption and shown on the frame sheet |
 | [2026-12-28](reviews/2026-12-28.md) | Likes | 3,004 — by a distance the most-engaged post in this batch |
