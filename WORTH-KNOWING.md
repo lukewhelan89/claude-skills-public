@@ -287,6 +287,34 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 
 ## Video
 
+### `aj47/motion-js` — a 13-day-old renderer benchmarked against one that is installed here
+_From the [2027-01-02](reviews/2027-01-02.md) review._
+**Source:** @techfren, https://www.instagram.com/p/DhlyF5wh9jV/
+(48,032 views / 886 likes at harvest)
+**What it actually is.** Motion graphics written as plain JavaScript on a
+canvas, rendered to MP4 by headless Chrome, with each frame going from the
+canvas straight into Chrome's hardware H.264 encoder via WebCodecs — no
+per-frame screenshots and no ffmpeg in the render loop. The repository slug was
+on screen and nowhere in the audio: `github.com/aj47/motion-js`.
+**Verified.** GitHub search API, 2027-01-02: **46 stars, 2 forks, 4 open issues,
+MIT, created 2026-12-20, pushed 2026-12-20**. README read first-party. Its own
+benchmark table — three 1080×1920 explainer scenes, 668 frames, median of five
+runs on an M1 Pro — gives motion-js **6.9 s (97 fps)**, fframes **8.3 s (81
+fps)**, raw JS in Node plus Skia then ffmpeg **12.9 s (52 fps)**, Remotion tuned
+**15.5 s (43 fps)** and Remotion at defaults **18.2 s (37 fps)**. The repository
+describes itself as *"~2x faster than Remotion"*, which is the tuned comparison
+and is the honest version of the reel's "I deleted Remotion".
+**The number that matters here is the one not in the table.** The on-screen
+chart adds a **HyperFrames = 15.4 s** row. The README's benchmark table has no
+HyperFrames row at all. HyperFrames is the only one of these that is actually
+installed on Luke's Macs, so the single figure bearing on his stack is the
+creator's own, unpublished and unreplicated. It is not repeated here as fact.
+**Takeaway.** Nothing to do. Render speed has never been a recorded bottleneck
+for the video work, and "faster at the same job" is not a gap. Worth a look
+again in a month if the repository is still being pushed to — on the same test
+item 31 is being held to. Revisit **2027-02-02**.
+**Relevant to:** video, leadership.
+
 ### 1. Two different arguments for deleting your scaffolding landed on the same day
 _From the [2026-12-21](reviews/2026-12-21.md) review._
 **What they actually are.** @agentic.james,
@@ -860,6 +888,77 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Leadership
+
+### `aj47/motion-js` — a 13-day-old renderer benchmarked against one that is installed here
+_From the [2027-01-02](reviews/2027-01-02.md) review._
+**Source:** @techfren, https://www.instagram.com/p/DhlyF5wh9jV/
+(48,032 views / 886 likes at harvest)
+**What it actually is.** Motion graphics written as plain JavaScript on a
+canvas, rendered to MP4 by headless Chrome, with each frame going from the
+canvas straight into Chrome's hardware H.264 encoder via WebCodecs — no
+per-frame screenshots and no ffmpeg in the render loop. The repository slug was
+on screen and nowhere in the audio: `github.com/aj47/motion-js`.
+**Verified.** GitHub search API, 2027-01-02: **46 stars, 2 forks, 4 open issues,
+MIT, created 2026-12-20, pushed 2026-12-20**. README read first-party. Its own
+benchmark table — three 1080×1920 explainer scenes, 668 frames, median of five
+runs on an M1 Pro — gives motion-js **6.9 s (97 fps)**, fframes **8.3 s (81
+fps)**, raw JS in Node plus Skia then ffmpeg **12.9 s (52 fps)**, Remotion tuned
+**15.5 s (43 fps)** and Remotion at defaults **18.2 s (37 fps)**. The repository
+describes itself as *"~2x faster than Remotion"*, which is the tuned comparison
+and is the honest version of the reel's "I deleted Remotion".
+**The number that matters here is the one not in the table.** The on-screen
+chart adds a **HyperFrames = 15.4 s** row. The README's benchmark table has no
+HyperFrames row at all. HyperFrames is the only one of these that is actually
+installed on Luke's Macs, so the single figure bearing on his stack is the
+creator's own, unpublished and unreplicated. It is not repeated here as fact.
+**Takeaway.** Nothing to do. Render speed has never been a recorded bottleneck
+for the video work, and "faster at the same job" is not a gap. Worth a look
+again in a month if the repository is still being pushed to — on the same test
+item 31 is being held to. Revisit **2027-02-02**.
+**Relevant to:** video, leadership.
+
+### `simplexai-labs/linger` — real, and not what the post says it is
+_From the [2027-01-02](reviews/2027-01-02.md) review._
+**Source:** @leonyxai, https://www.instagram.com/p/DgJFeG2xdHc/ — the same post
+as item 34 above, recorded here because the corrections are worth having on file
+whether or not the rule gets written.
+**What it actually is.** A local personal-agent desktop app plus its own MoE
+inference engine. No repository slug appears anywhere in the reel — the whole
+post is a screen recording of other people's X posts — so it was identified by
+name and confirmed against the project's own homepage link.
+**Verified.** GitHub search API, 2027-01-02: `simplexai-labs/linger` — **7,652
+stars, 644 forks, 162 open issues, created 2026-11-10, pushed 2027-01-01**,
+licence reported as **NOASSERTION**, i.e. not a standard OSI licence. Its engine
+`simplexai-labs/PolyStrata` — **3,397 stars, created 2026-10-06, pushed
+2027-01-01**. README and `LICENSE` read first-party.
+**Three corrections, all from the project's own files.**
+1. **"Free and open source" is not the whole licence.** `LICENSE` is a
+   *modified* Apache 2.0. Commercial use by a company for its own work is
+   explicitly allowed. What is not: offering it to third parties as a hosted or
+   managed service without a written commercial licence, and removing or
+   modifying the logo or copyright in its console. For an agency that might
+   otherwise think about running something like this for a client, those are the
+   two conditions that matter, and neither is visible from the repository badge.
+2. **"125B model on a 12 GB GPU" omits the requirement that decides it.** The
+   README's own wording: the 125B model "runs on a **12 GB card with 64 GB of
+   RAM**", because the engine keeps the busiest experts on the GPU and the rest
+   in RAM or on SSD. The quoted result is 45.5 tokens/second on a 12 GB RTX
+   3060. The reel names the 12 GB card and never mentions the 64 GB.
+3. **"One of DeepSeek's earliest researchers" is unverified.** The README names
+   no such provenance; nothing first-party was found that confirms or denies it.
+   It is not repeated here as fact and nothing below depends on it.
+**On the performance tables.** The README carries a large set of tokens/second
+figures and a "SimplexAI score" scale placing some local configurations near
+named cloud models. Every one of those is the vendor's own benchmark of its own
+product, unreplicated by anyone. None is repeated here as a number to rely on.
+**Takeaway.** Nothing to install, and not only because a cloud run cannot scan
+it. It is a desktop agent that reads mail, calendar and chat, drives desktop
+applications, and by its own description borrows a signed-in browser — the same
+privilege question as the three tools already held until **2027-01-18**. It has
+been added to that row as a fourth instance and will be judged with them.
+`scan: pending — cloud run, needs skillspector on Luke's Mac`.
+**Relevant to:** leadership, leadership.
+---
 
 ### 1. A local model becomes an agent through a harness, and the harness in this post is a 130,000-star one with a first-party Ollama command
 _From the [2027-01-01](reviews/2027-01-01.md) review._
@@ -1878,6 +1977,15 @@ _From the [2026-10-13-resort](reviews/2026-10-13-resort.md) review._
 - **Relevant to:** sales, leadership.
 
 ## Everyone
+
+### One slug never assessed here, per genre rule 2
+_From the [2027-01-02](reviews/2027-01-02.md) review._
+`dmtrKovalenko/fframes` — "programmatic video rendering framework that is
+actually fast", Rust and Skia. GitHub search API, 2027-01-02: **8,878 stars, 366
+forks, 83 open issues, MIT, created 2021-11-22, pushed 2027-01-01**. Five years
+old and pushed to yesterday, which makes it a far more serious project than the
+post's subject; it is listed because rule 2 asks for slugs never assessed, not
+because anything here needs it.
 
 ### Lightpanda's sibling: an official agent skill
 _From the [2026-11-15](reviews/2026-11-15.md) review._

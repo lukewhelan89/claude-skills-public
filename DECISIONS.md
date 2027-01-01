@@ -1,6 +1,6 @@
 # Decisions
 
-From `skills.json`, generated 2027-01-01. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
+From `skills.json`, generated 2027-01-02. Every tool is checked against the GitHub API and scanned with NVIDIA SkillSpector before install.
 
 ## Approved and installed
 
